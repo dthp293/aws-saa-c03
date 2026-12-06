@@ -1,0 +1,5 @@
+# Keep text files with LF line endings on every OS: tests/sw-stamp.test.js and tests/csp.test.js hash the exact bytes
+# of the site files, so CRLF checkouts (Windows with core.autocrlf) would fail them.
+* text=auto eol=lf
+*.png binary
+*.ico binary

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <!-- Content Security Policy: only this site's own files may run. The inline script below is allowed by its hash
+       (tests/csp.test.js checks that the hash matches; update it here when that script changes). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+uvrfEIgQH534q0dNvRAj7IREMlR0yDqIEWa3OUUg+c='; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#232f3e">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Ôn thi AWS Certified Solutions Architect – Associate (SAA-C03): bài học, SRS, thi thử. Dùng được offline.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SAA-C03">
+  <title>SAA-C03 Study</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Bản English/日本語: ẩn chữ trên thanh điều hướng cho tới khi js/main.js nạp xong bộ ngôn ngữ (tránh nháy chữ tiếng Việt).
+       Lần đầu mở (chưa có dữ liệu lưu): theo ngôn ngữ trình duyệt, giống firstLang() trong js/core.js.
+       Script này chỉ dùng ký tự ASCII để hash trong CSP không phụ thuộc mã hóa; sửa nó thì cập nhật hash (tests/csp.test.js). -->
+  <script>(function () { try { var r = localStorage.getItem('saa-c03-study-v1'), s = JSON.parse(r || '{}'), ui = s && s.settings && s.settings.ui;
+    if (r === null) { var L = navigator.languages || [navigator.language]; for (var i = 0; i < L.length && !ui; i++) { var b = String(L[i]).toLowerCase().split('-')[0]; if (b === 'vi' || b === 'en' || b === 'ja') ui = b; } }
+    if (ui === 'en' || ui === 'ja') document.documentElement.classList.add('i18n-loading'); } catch (e) {} })();</script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/">☁️ SAA-C03 <span>Study</span></a>
+    <nav id="nav">
+      <a href="#/" data-r=""><span data-i18n="nav.home">Trang chủ</span></a>
+      <a href="#/review" data-r="review"><span data-i18n="nav.review">Ôn hôm nay</span> <b id="dueBadge" class="badge"></b></a>
+      <a href="#/practice" data-r="practice"><span data-i18n="nav.practice">Luyện tập</span></a>
+      <a href="#/exam" data-r="exam"><span data-i18n="nav.exam">Thi thử</span></a>
+      <a href="#/learn" data-r="learn"><span data-i18n="nav.learn">Bài học</span></a>
+      <a href="#/glossary" data-r="glossary"><span data-i18n="nav.glossary">Từ vựng</span></a>
+      <a href="#/settings" data-r="settings"><span data-i18n="nav.settings">Cài đặt</span></a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <div id="tip" role="tooltip" hidden></div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+  <script src="content/domains.js"></script>
+  <script src="content/glossary.js"></script>
+  <script src="content/services.js"></script>
+  <script src="content/quick-summary.js"></script>
+  <script src="content/lessons/course-a.js"></script>
+  <script src="content/lessons/course-b.js"></script>
+  <script src="content/lessons/course-c.js"></script>
+  <script src="content/lessons/course-d.js"></script>
+  <script src="content/lessons/course-e.js"></script>
+  <script src="content/lessons/course-f.js"></script>
+  <script src="content/questions/d1.js"></script>
+  <script src="content/questions/d2.js"></script>
+  <script src="content/questions/d3.js"></script>
+  <script src="content/questions/d4.js"></script>
+  <script src="content/exam/d1.js"></script>
+  <script src="content/exam/d2.js"></script>
+  <script src="content/exam/d3.js"></script>
+  <script src="content/exam/d4.js"></script>
+  <script src="content/tags.js"></script>
+  <!-- Chuỗi giao diện tiếng Việt (luôn tải, dùng làm dự phòng). Bản en/ja do js/main.js tự nạp từ i18n/<lang>/ theo Cài đặt. -->
+  <script src="i18n/vi/ui.js"></script>
+  <!-- App code: plain scripts sharing one global scope, in this order (core first, main last). See js/. -->
+  <script src="js/core.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/keywords.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/learn.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/pwa.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
