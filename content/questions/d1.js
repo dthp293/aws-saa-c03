@@ -5,7 +5,7 @@
  * why = lý do cho từng lựa chọn. Chú thích sau id: task statement + bài học (nguồn của .parts/d1/tags.json). */
 (window.CLF = window.CLF || {}).questions = (window.CLF.questions || []).concat([
   {
-    id: "d1-1", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-1", d: 1, lvl: 1, // 1.1 1-1
     en: "A company runs a reporting application on Amazon EC2 instances. The application must read objects from an Amazon S3 bucket. The security team prohibits storing long-term credentials on the instances. Which solution meets these requirements?",
     vi: "Một công ty chạy ứng dụng báo cáo trên các EC2 instance. Ứng dụng cần đọc object từ một S3 bucket. Đội bảo mật cấm lưu credential dài hạn trên instance. Giải pháp nào đáp ứng yêu cầu?",
     opts: [
@@ -43,7 +43,7 @@
     ],
   },
   {
-    id: "d1-3", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-3", d: 1, lvl: 1, // 1.1 1-1
     en: "An IAM user has an identity-based policy that allows s3:* on all resources. A bucket policy on one bucket contains an explicit Deny for s3:DeleteObject for all principals. The user and the bucket are in the same account. What happens when the user tries to delete an object in that bucket?",
     vi: "Một IAM user có identity-based policy cho phép s3:* trên mọi tài nguyên. Bucket policy của một bucket có câu Deny rõ ràng với s3:DeleteObject cho mọi principal. User và bucket cùng account. Điều gì xảy ra khi user thử xóa object trong bucket đó?",
     opts: [
@@ -62,7 +62,7 @@
     ],
   },
   {
-    id: "d1-4", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-4", d: 1, lvl: 1, // 1.1 1-1
     en: "A security engineer must make sure that IAM users can terminate production EC2 instances only when they have signed in with multi-factor authentication (MFA). Which solution meets this requirement?",
     vi: "Kỹ sư bảo mật cần bảo đảm IAM user chỉ terminate được EC2 instance production khi họ đã đăng nhập bằng MFA. Giải pháp nào đáp ứng?",
     opts: [
@@ -81,7 +81,7 @@
     ],
   },
   {
-    id: "d1-5", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-5", d: 1, lvl: 1, // 1.1 1-1
     en: "A company has just created a new standalone AWS account for a production workload. Which actions should a solutions architect take to secure the root user? (Choose TWO.)",
     vi: "Một công ty vừa tạo AWS account độc lập mới cho workload production. Solutions architect nên làm gì để bảo vệ root user? (Chọn 2.)",
     opts: [
@@ -140,7 +140,7 @@
     ],
   },
   {
-    id: "d1-8", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-8", d: 1, lvl: 1, // 1.1 1-1
     en: "A company migrates a self-managed MySQL database on Amazon EC2 to Amazon RDS for MySQL. Under the AWS shared responsibility model, which task remains the company's responsibility after the migration?",
     vi: "Một công ty chuyển database MySQL tự quản lý trên EC2 sang Amazon RDS for MySQL. Theo shared responsibility model, sau khi chuyển việc nào vẫn là trách nhiệm của công ty?",
     opts: [
@@ -159,7 +159,7 @@
     ],
   },
   {
-    id: "d1-9", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-9", d: 1, lvl: 1, // 1.1 1-1
     en: "An IAM role has the AdministratorAccess managed policy attached. The role also has a permissions boundary that allows only Amazon S3 and Amazon DynamoDB actions. A user assumes the role and tries to launch an EC2 instance. What is the result?",
     vi: "Một IAM role được gắn managed policy AdministratorAccess. Role còn có permissions boundary chỉ cho phép action của S3 và DynamoDB. Một user assume role này và thử tạo EC2 instance. Kết quả là gì?",
     opts: [
@@ -216,7 +216,7 @@
     ],
   },
   {
-    id: "d1-12", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-12", d: 1, lvl: 1, // 1.1 1-1
     en: "A developer's IAM policy allows iam:PassRole on all resources and full access to AWS Lambda. A security review flags this as a privilege escalation risk. Why?",
     vi: "IAM policy của một developer cho phép iam:PassRole trên mọi tài nguyên và toàn quyền với Lambda. Đợt rà soát bảo mật đánh dấu đây là rủi ro leo thang đặc quyền. Vì sao?",
     opts: [
@@ -235,7 +235,7 @@
     ],
   },
   {
-    id: "d1-13", d: 1, lvl: 2, // 1.1 1-1
+    id: "d1-13", d: 1, lvl: 1, // 1.1 1-1
     en: "A company's security policy states that human users must not have long-term AWS credentials. The company uses an external identity provider for its 300 employees. Which design aligns with AWS best practices?",
     vi: "Chính sách bảo mật của công ty quy định người dùng không được có credential AWS dài hạn. Công ty dùng một identity provider bên ngoài cho 300 nhân viên. Thiết kế nào đúng với best practice của AWS?",
     opts: [
@@ -349,7 +349,7 @@
     ],
   },
   {
-    id: "d1-19", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-19", d: 1, lvl: 1, // 1.1 1-2
     en: "A CI/CD pipeline that runs outside AWS on a platform that issues OpenID Connect (OIDC) tokens must deploy resources to an AWS account. The company wants to avoid storing AWS access keys in the pipeline. Which solution meets these requirements?",
     vi: "Một pipeline CI/CD chạy ngoài AWS, trên nền tảng có phát token OpenID Connect (OIDC), cần triển khai tài nguyên vào một AWS account. Công ty không muốn lưu access key AWS trong pipeline. Giải pháp nào đáp ứng?",
     opts: [
@@ -387,7 +387,7 @@
     ],
   },
   {
-    id: "d1-21", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-21", d: 1, lvl: 1, // 1.1 1-2
     en: "A company's operations engineers work in a central account. They occasionally need administrative access to a production account. The company wants each access to be temporary and logged. Which solution meets these requirements?",
     vi: "Kỹ sư vận hành của công ty làm việc ở một account trung tâm. Thỉnh thoảng họ cần quyền quản trị ở account production. Công ty muốn mỗi lần truy cập đều là tạm thời và được ghi log. Giải pháp nào đáp ứng?",
     opts: [
@@ -406,7 +406,7 @@
     ],
   },
   {
-    id: "d1-22", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-22", d: 1, lvl: 1, // 1.1 1-2
     en: "A company has 15 employees and no existing identity provider. The employees need access to three AWS accounts in an organization. The company wants to follow AWS best practices and avoid IAM users. What should a solutions architect recommend?",
     vi: "Một công ty có 15 nhân viên và chưa có identity provider nào. Nhân viên cần truy cập ba AWS account trong một organization. Công ty muốn theo best practice của AWS và tránh dùng IAM user. Solutions architect nên đề xuất gì?",
     opts: [
@@ -444,7 +444,7 @@
     ],
   },
   {
-    id: "d1-24", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-24", d: 1, lvl: 1, // 1.1 1-2
     en: "A company's servers in an on-premises data center need to call AWS APIs. The servers already have X.509 certificates issued by the company's public key infrastructure (PKI). The company wants the servers to use temporary credentials. Which solution meets these requirements?",
     vi: "Các server trong data center on-premises của một công ty cần gọi API của AWS. Server đã có chứng chỉ X.509 do hạ tầng khóa công khai (PKI) của công ty cấp. Công ty muốn server dùng credential tạm thời. Giải pháp nào đáp ứng?",
     opts: [
@@ -463,7 +463,7 @@
     ],
   },
   {
-    id: "d1-25", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-25", d: 1, lvl: 1, // 1.1 1-2
     en: "A company wants to give its customers' AWS accounts access to messages in an Amazon SQS queue. The customers' applications must keep using their own roles without switching identities. Which approach should a solutions architect use?",
     vi: "Một công ty muốn cho AWS account của khách hàng truy cập message trong một SQS queue. Ứng dụng của khách phải tiếp tục dùng role của chính họ, không đổi danh tính. Solutions architect nên dùng cách nào?",
     opts: [
@@ -482,7 +482,7 @@
     ],
   },
   {
-    id: "d1-26", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-26", d: 1, lvl: 1, // 1.1 1-2
     en: "A role in account B trusts account A. A user in account A tries to assume the role and receives an AccessDenied error. The trust policy is correct. What is the MOST likely cause?",
     vi: "Một role ở account B trust account A. Một user ở account A thử assume role và nhận lỗi AccessDenied. Trust policy đã đúng. Nguyên nhân có khả năng nhất là gì?",
     opts: [
@@ -501,7 +501,7 @@
     ],
   },
   {
-    id: "d1-27", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-27", d: 1, lvl: 1, // 1.1 1-2
     en: "A company uses a SAML 2.0 identity provider and has a single AWS account. Which statements about federating the identity provider with IAM are correct? (Choose TWO.)",
     vi: "Một công ty dùng identity provider SAML 2.0 và có một AWS account. Phát biểu nào về việc federate identity provider với IAM là đúng? (Chọn 2.)",
     opts: [
@@ -522,7 +522,7 @@
     ],
   },
   {
-    id: "d1-28", d: 1, lvl: 2, // 1.1 1-2
+    id: "d1-28", d: 1, lvl: 1, // 1.1 1-2
     en: "An application on Amazon ECS assumes role A through its task role. The application then uses role A's credentials to assume role B in another account and requests a 4-hour session. Role B has a maximum session duration of 8 hours. What happens?",
     vi: "Một ứng dụng trên ECS dùng task role để assume role A. Sau đó ứng dụng dùng credential của role A để assume role B ở account khác và yêu cầu phiên 4 giờ. Role B có maximum session duration 8 giờ. Điều gì xảy ra?",
     opts: [
@@ -560,7 +560,7 @@
     ],
   },
   {
-    id: "d1-30", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-30", d: 1, lvl: 1, // 1.1 1-3
     en: "An SCP that denies all Amazon EC2 actions is attached to the root of an organization. An administrator in the management account can still launch EC2 instances. Why?",
     vi: "Một SCP cấm mọi action của EC2 được gắn vào root của organization. Một quản trị viên ở management account vẫn tạo được EC2 instance. Vì sao?",
     opts: [
@@ -598,7 +598,7 @@
     ],
   },
   {
-    id: "d1-32", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-32", d: 1, lvl: 1, // 1.1 1-3
     en: "A networking team owns a VPC in a central account. Application teams in other accounts of the same organization must launch their EC2 instances into subnets of that VPC while keeping the instances in their own accounts. Which solution meets these requirements?",
     vi: "Đội mạng sở hữu một VPC ở account trung tâm. Các đội ứng dụng ở account khác trong cùng organization cần tạo EC2 instance vào subnet của VPC đó, nhưng instance vẫn thuộc account của họ. Giải pháp nào đáp ứng?",
     opts: [
@@ -636,7 +636,7 @@
     ],
   },
   {
-    id: "d1-34", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-34", d: 1, lvl: 1, // 1.1 1-3
     en: "A company shares an S3 bucket with all accounts in its organization. Accounts are added and removed frequently. The company wants a bucket policy that does not need to change when accounts change. Which condition key should the policy use?",
     vi: "Một công ty chia sẻ một S3 bucket cho mọi account trong organization. Account được thêm bớt thường xuyên. Công ty muốn bucket policy không phải sửa khi danh sách account thay đổi. Policy nên dùng condition key nào?",
     opts: [
@@ -674,7 +674,7 @@
     ],
   },
   {
-    id: "d1-36", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-36", d: 1, lvl: 1, // 1.1 1-3
     en: "A company uses AWS Control Tower. The compliance team wants to be notified when any account has an S3 bucket that allows public read access, without blocking any actions. Which type of control should the company enable?",
     vi: "Một công ty dùng AWS Control Tower. Đội compliance muốn được biết khi account nào có S3 bucket cho phép đọc public, nhưng không chặn hành động nào. Công ty nên bật loại control nào?",
     opts: [
@@ -712,7 +712,7 @@
     ],
   },
   {
-    id: "d1-38", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-38", d: 1, lvl: 1, // 1.1 1-3
     en: "A company wants to delegate the administration of Amazon GuardDuty and AWS Security Hub for the whole organization to its security team. The company follows the best practice of limiting use of the management account. What should a solutions architect do?",
     vi: "Một công ty muốn giao việc quản trị Amazon GuardDuty và AWS Security Hub của cả organization cho đội bảo mật. Công ty theo best practice hạn chế dùng management account. Solutions architect nên làm gì?",
     opts: [
@@ -790,7 +790,7 @@
     ],
   },
   {
-    id: "d1-42", d: 1, lvl: 2, // 1.1 1-3
+    id: "d1-42", d: 1, lvl: 1, // 1.1 1-3
     en: "A company shares a transit gateway from its network account by using AWS RAM. Sharing with accounts inside the organization works immediately, but a partner account outside the organization cannot see the transit gateway. What is the MOST likely reason?",
     vi: "Một công ty chia sẻ transit gateway từ account mạng bằng AWS RAM. Chia sẻ cho account trong organization có hiệu lực ngay, nhưng account đối tác ngoài organization không thấy transit gateway. Lý do có khả năng nhất là gì?",
     opts: [
@@ -828,7 +828,7 @@
     ],
   },
   {
-    id: "d1-44", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-44", d: 1, lvl: 1, // 1.2 1-4
     en: "A company's web servers are under attack from a small set of known IP addresses. The servers sit behind a Network Load Balancer in public subnets. The company needs to block these addresses immediately at the subnet level. What should a solutions architect do?",
     vi: "Web server của một công ty đang bị tấn công từ một nhóm nhỏ địa chỉ IP đã biết. Server nằm sau Network Load Balancer ở public subnet. Công ty cần chặn ngay các địa chỉ này ở mức subnet. Solutions architect nên làm gì?",
     opts: [
@@ -866,7 +866,7 @@
     ],
   },
   {
-    id: "d1-46", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-46", d: 1, lvl: 1, // 1.2 1-4
     en: "A company must give system administrators shell access to EC2 instances in private subnets. The security team requires that no inbound ports are open, no SSH keys are managed, and every session is logged. Which solution meets these requirements?",
     vi: "Một công ty cần cho quản trị viên truy cập shell vào EC2 instance ở private subnet. Đội bảo mật yêu cầu không mở cổng inbound nào, không quản lý SSH key và mọi phiên đều được ghi log. Giải pháp nào đáp ứng?",
     opts: [
@@ -923,7 +923,7 @@
     ],
   },
   {
-    id: "d1-49", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-49", d: 1, lvl: 1, // 1.2 1-4
     en: "A security team needs to investigate which IP addresses have been sending traffic that is rejected by the security groups of a group of EC2 instances. Which solution provides this information?",
     vi: "Đội bảo mật cần điều tra những địa chỉ IP nào đã gửi lưu lượng bị security group của một nhóm EC2 instance từ chối. Giải pháp nào cung cấp thông tin này?",
     opts: [
@@ -942,7 +942,7 @@
     ],
   },
   {
-    id: "d1-50", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-50", d: 1, lvl: 1, // 1.2 1-4
     en: "A company has VPC A peered with VPC B, and VPC B peered with VPC C. Instances in VPC A cannot reach instances in VPC C. Route tables and security groups in VPC A and VPC C allow the traffic. What is the cause?",
     vi: "Một công ty có VPC A peering với VPC B, và VPC B peering với VPC C. Instance ở VPC A không tới được instance ở VPC C. Route table và security group ở VPC A và VPC C đều cho phép. Nguyên nhân là gì?",
     opts: [
@@ -980,7 +980,7 @@
     ],
   },
   {
-    id: "d1-52", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-52", d: 1, lvl: 1, // 1.2 1-4
     en: "A company's EC2 instances in a private subnet use IPv6 addresses. The instances must initiate outbound connections to the internet, but the internet must not initiate connections to them. Which component should a solutions architect add?",
     vi: "Các EC2 instance của một công ty ở private subnet dùng địa chỉ IPv6. Instance cần chủ động kết nối ra internet, nhưng internet không được chủ động kết nối tới chúng. Solutions architect nên thêm thành phần nào?",
     opts: [
@@ -999,7 +999,7 @@
     ],
   },
   {
-    id: "d1-53", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-53", d: 1, lvl: 1, // 1.2 1-4
     en: "Which statements correctly describe security groups and network ACLs? (Choose TWO.)",
     vi: "Phát biểu nào mô tả đúng về security group và network ACL? (Chọn 2.)",
     opts: [
@@ -1020,7 +1020,7 @@
     ],
   },
   {
-    id: "d1-54", d: 1, lvl: 2, // 1.2 1-4
+    id: "d1-54", d: 1, lvl: 1, // 1.2 1-4
     en: "A company wants to analyze the full packet contents of traffic that reaches a set of EC2 instances by using a third-party intrusion detection appliance. Which AWS feature should the company use to send the traffic to the appliance?",
     vi: "Một công ty muốn phân tích toàn bộ nội dung gói tin của lưu lượng tới một nhóm EC2 instance bằng thiết bị phát hiện xâm nhập của bên thứ ba. Công ty nên dùng tính năng AWS nào để đưa lưu lượng tới thiết bị đó?",
     opts: [
@@ -1134,7 +1134,7 @@
     ],
   },
   {
-    id: "d1-60", d: 1, lvl: 2, // 1.2 1-5
+    id: "d1-60", d: 1, lvl: 1, // 1.2 1-5
     en: "A company needs an encrypted private connection between its office and a VPC by the end of the week. Bandwidth needs are modest. Which solution should a solutions architect recommend?",
     vi: "Một công ty cần kết nối riêng có mã hóa giữa văn phòng và VPC trước cuối tuần. Nhu cầu băng thông khiêm tốn. Solutions architect nên đề xuất gì?",
     opts: [
@@ -1153,7 +1153,7 @@
     ],
   },
   {
-    id: "d1-61", d: 1, lvl: 2, // 1.2 1-5
+    id: "d1-61", d: 1, lvl: 1, // 1.2 1-5
     en: "A company's employees work from home on laptops and need secure access to internal applications in a VPC. The company uses Active Directory for authentication and wants a managed solution. Which solution meets these requirements?",
     vi: "Nhân viên của một công ty làm việc tại nhà bằng laptop và cần truy cập an toàn vào ứng dụng nội bộ trong VPC. Công ty dùng Active Directory để xác thực và muốn một giải pháp managed. Giải pháp nào đáp ứng?",
     opts: [
@@ -1172,7 +1172,7 @@
     ],
   },
   {
-    id: "d1-62", d: 1, lvl: 2, // 1.2 1-5
+    id: "d1-62", d: 1, lvl: 1, // 1.2 1-5
     en: "A company must restrict outbound traffic from its VPCs so that workloads can reach only an approved list of domain names. The company also wants managed intrusion prevention. Which solution meets these requirements?",
     vi: "Một công ty phải giới hạn lưu lượng đi ra từ các VPC để workload chỉ tới được một danh sách tên miền đã duyệt. Công ty cũng muốn có ngăn chặn xâm nhập dạng managed. Giải pháp nào đáp ứng?",
     opts: [
@@ -1229,7 +1229,7 @@
     ],
   },
   {
-    id: "d1-65", d: 1, lvl: 2, // 1.2 1-6
+    id: "d1-65", d: 1, lvl: 1, // 1.2 1-6
     en: "A company's public web application runs behind an Application Load Balancer. Security scans show attempts at SQL injection and cross-site scripting. The company wants to block these requests with the LEAST operational overhead. What should a solutions architect do?",
     vi: "Ứng dụng web công khai của một công ty chạy sau Application Load Balancer. Kết quả quét bảo mật cho thấy có các nỗ lực SQL injection và cross-site scripting. Công ty muốn chặn các request này với ít công vận hành nhất. Solutions architect nên làm gì?",
     opts: [
@@ -1248,7 +1248,7 @@
     ],
   },
   {
-    id: "d1-66", d: 1, lvl: 2, // 1.2 1-6
+    id: "d1-66", d: 1, lvl: 1, // 1.2 1-6
     en: "An e-commerce company runs a revenue-critical site on Amazon CloudFront and Application Load Balancers. The company wants enhanced DDoS detection, access to AWS DDoS experts during an attack, and protection from scaling charges caused by an attack. Which solution meets these requirements?",
     vi: "Một công ty thương mại điện tử chạy website mang lại doanh thu chính trên CloudFront và các Application Load Balancer. Công ty muốn phát hiện DDoS nâng cao, được chuyên gia DDoS của AWS hỗ trợ khi bị tấn công và được bảo vệ khỏi chi phí scale do tấn công gây ra. Giải pháp nào đáp ứng?",
     opts: [
@@ -1286,7 +1286,7 @@
     ],
   },
   {
-    id: "d1-68", d: 1, lvl: 2, // 1.2 1-6
+    id: "d1-68", d: 1, lvl: 1, // 1.2 1-6
     en: "A login API behind Amazon API Gateway receives thousands of requests per minute from individual IP addresses that try many passwords. The company wants to automatically block clients that exceed a request threshold. Which solution meets this requirement?",
     vi: "Một API đăng nhập sau Amazon API Gateway nhận hàng nghìn request mỗi phút từ các IP riêng lẻ đang thử nhiều mật khẩu. Công ty muốn tự động chặn client vượt ngưỡng request. Giải pháp nào đáp ứng?",
     opts: [
@@ -1362,7 +1362,7 @@
     ],
   },
   {
-    id: "d1-72", d: 1, lvl: 2, // 1.2 1-6
+    id: "d1-72", d: 1, lvl: 1, // 1.2 1-6
     en: "Because of licensing rules, a company must prevent users in two specific countries from accessing content that is delivered through an Amazon CloudFront distribution. Which solution requires the LEAST effort?",
     vi: "Vì quy định bản quyền, một công ty phải ngăn người dùng ở hai quốc gia cụ thể truy cập nội dung phân phối qua một CloudFront distribution. Giải pháp nào ít công sức nhất?",
     opts: [
@@ -1381,7 +1381,7 @@
     ],
   },
   {
-    id: "d1-73", d: 1, lvl: 2, // 1.2 1-6
+    id: "d1-73", d: 1, lvl: 1, // 1.2 1-6
     en: "A solutions architect is designing an architecture that must be resilient to DDoS attacks. Which design choices help reduce the impact of such attacks? (Choose TWO.)",
     vi: "Solutions architect thiết kế một kiến trúc phải chịu được tấn công DDoS. Lựa chọn thiết kế nào giúp giảm tác động của các cuộc tấn công đó? (Chọn 2.)",
     opts: [
@@ -1421,7 +1421,7 @@
     ],
   },
   {
-    id: "d1-75", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-75", d: 1, lvl: 1, // 1.2 1-7
     en: "A startup is building a mobile app. Users must be able to sign up, sign in with email or with their Google accounts, and reset their passwords. The startup wants to avoid building and operating its own user directory. Which solution meets these requirements?",
     vi: "Một startup đang xây ứng dụng mobile. Người dùng cần đăng ký, đăng nhập bằng email hoặc tài khoản Google và đặt lại mật khẩu. Startup không muốn tự xây và vận hành thư mục người dùng. Giải pháp nào đáp ứng?",
     opts: [
@@ -1440,7 +1440,7 @@
     ],
   },
   {
-    id: "d1-76", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-76", d: 1, lvl: 1, // 1.2 1-7
     en: "Users of a mobile game sign in through an Amazon Cognito user pool. The app must upload screenshots directly to an S3 bucket by using AWS credentials that are scoped to each user. Which solution meets this requirement?",
     vi: "Người dùng một game mobile đăng nhập qua Cognito user pool. App cần upload ảnh chụp màn hình thẳng lên S3 bucket bằng credential AWS giới hạn theo từng người dùng. Giải pháp nào đáp ứng?",
     opts: [
@@ -1459,7 +1459,7 @@
     ],
   },
   {
-    id: "d1-77", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-77", d: 1, lvl: 1, // 1.2 1-7
     en: "An application on Amazon ECS connects to an Amazon Aurora MySQL database. The security team requires that the database password is stored securely and rotated automatically every 30 days without application downtime. Which solution meets these requirements with the LEAST operational overhead?",
     vi: "Một ứng dụng trên Amazon ECS kết nối tới database Aurora MySQL. Đội bảo mật yêu cầu mật khẩu database được lưu an toàn và tự động rotation mỗi 30 ngày, không gây gián đoạn ứng dụng. Giải pháp nào ít công vận hành nhất?",
     opts: [
@@ -1497,7 +1497,7 @@
     ],
   },
   {
-    id: "d1-79", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-79", d: 1, lvl: 1, // 1.2 1-7
     en: "A company wants its application on EC2 instances to connect to an Amazon RDS for PostgreSQL database without storing any database password. Which solution meets this requirement?",
     vi: "Một công ty muốn ứng dụng trên EC2 kết nối tới database Amazon RDS for PostgreSQL mà không lưu bất kỳ mật khẩu database nào. Giải pháp nào đáp ứng?",
     opts: [
@@ -1516,7 +1516,7 @@
     ],
   },
   {
-    id: "d1-80", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-80", d: 1, lvl: 1, // 1.2 1-7
     en: "A REST API on Amazon API Gateway must accept requests only from callers that present a token issued by a third-party identity system. The token format is proprietary and requires custom validation logic. Which API Gateway feature should a solutions architect use?",
     vi: "Một REST API trên Amazon API Gateway chỉ được nhận request từ bên gọi có token do một hệ thống danh tính bên thứ ba cấp. Định dạng token là riêng và cần logic kiểm tra tùy chỉnh. Solutions architect nên dùng tính năng nào của API Gateway?",
     opts: [
@@ -1554,7 +1554,7 @@
     ],
   },
   {
-    id: "d1-82", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-82", d: 1, lvl: 1, // 1.2 1-7
     en: "A penetration test shows that a server-side request forgery (SSRF) flaw in a web application on EC2 could be used to steal the instance role's credentials from the instance metadata service. Which action reduces this risk?",
     vi: "Một đợt kiểm thử xâm nhập cho thấy lỗ hổng server-side request forgery (SSRF) trong ứng dụng web trên EC2 có thể bị lợi dụng để lấy trộm credential của instance role từ instance metadata service. Hành động nào giảm rủi ro này?",
     opts: [
@@ -1592,7 +1592,7 @@
     ],
   },
   {
-    id: "d1-84", d: 1, lvl: 2, // 1.2 1-7
+    id: "d1-84", d: 1, lvl: 1, // 1.2 1-7
     en: "A solutions architect reviews an application for credential security. Which changes improve how the application handles credentials? (Choose TWO.)",
     vi: "Solutions architect rà soát một ứng dụng về bảo mật credential. Thay đổi nào cải thiện cách ứng dụng xử lý credential? (Chọn 2.)",
     opts: [
@@ -1613,7 +1613,7 @@
     ],
   },
   {
-    id: "d1-85", d: 1, lvl: 2, // 1.2 1-8
+    id: "d1-85", d: 1, lvl: 1, // 1.2 1-8
     en: "A company wants to be alerted when EC2 instances communicate with known command-and-control servers or when IAM credentials are used from unusual locations. The company does not want to deploy agents or manage log pipelines. Which service should a solutions architect enable?",
     vi: "Một công ty muốn được cảnh báo khi EC2 instance liên lạc với máy chủ command-and-control đã biết hoặc khi credential IAM bị dùng từ nơi bất thường. Công ty không muốn cài agent hay quản lý đường ống log. Solutions architect nên bật dịch vụ nào?",
     opts: [
@@ -1632,7 +1632,7 @@
     ],
   },
   {
-    id: "d1-86", d: 1, lvl: 2, // 1.2 1-8
+    id: "d1-86", d: 1, lvl: 1, // 1.2 1-8
     en: "A company must continuously scan its EC2 instances and the container images in Amazon ECR for known software vulnerabilities (CVEs). Which service meets this requirement?",
     vi: "Một công ty phải liên tục quét EC2 instance và container image trong Amazon ECR để tìm lỗ hổng phần mềm đã biết (CVE). Dịch vụ nào đáp ứng?",
     opts: [
@@ -1651,7 +1651,7 @@
     ],
   },
   {
-    id: "d1-87", d: 1, lvl: 2, // 1.2 1-8
+    id: "d1-87", d: 1, lvl: 1, // 1.2 1-8
     en: "After Amazon GuardDuty reports a finding about a compromised IAM role, the security team needs to visualize which resources the role accessed and which API calls it made over the past weeks to determine the root cause. Which service is designed for this?",
     vi: "Sau khi GuardDuty báo finding về một IAM role bị xâm nhập, đội bảo mật cần xem trực quan role đó đã truy cập tài nguyên nào và gọi API nào trong các tuần qua để xác định nguyên nhân gốc. Dịch vụ nào được thiết kế cho việc này?",
     opts: [
@@ -1689,7 +1689,7 @@
     ],
   },
   {
-    id: "d1-89", d: 1, lvl: 2, // 1.3 1-8
+    id: "d1-89", d: 1, lvl: 1, // 1.3 1-8
     en: "A company stores millions of customer documents in Amazon S3. The compliance team must identify which buckets contain personally identifiable information (PII) so that stricter controls can be applied. Which solution requires the LEAST effort?",
     vi: "Một công ty lưu hàng triệu tài liệu khách hàng trong Amazon S3. Đội compliance cần xác định bucket nào chứa thông tin định danh cá nhân (PII) để áp kiểm soát chặt hơn. Giải pháp nào ít công sức nhất?",
     opts: [
@@ -1727,7 +1727,7 @@
     ],
   },
   {
-    id: "d1-91", d: 1, lvl: 2, // 1.3 1-8
+    id: "d1-91", d: 1, lvl: 1, // 1.3 1-8
     en: "An external auditor asks a company for evidence that the AWS data centers hosting its workload comply with SOC 2 and ISO 27001. Where should the company get this evidence?",
     vi: "Kiểm toán viên bên ngoài yêu cầu một công ty cung cấp bằng chứng rằng data center AWS chứa workload của họ tuân thủ SOC 2 và ISO 27001. Công ty lấy bằng chứng này ở đâu?",
     opts: [
@@ -1784,7 +1784,7 @@
     ],
   },
   {
-    id: "d1-94", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-94", d: 1, lvl: 1, // 1.3 1-9
     en: "A company has an unencrypted Amazon RDS for MySQL DB instance in production. A new policy requires encryption at rest. Which approach should a solutions architect use to encrypt the database?",
     vi: "Một công ty có DB instance Amazon RDS for MySQL production chưa mã hóa. Chính sách mới yêu cầu mã hóa at rest. Solutions architect nên dùng cách nào để mã hóa database?",
     opts: [
@@ -1803,7 +1803,7 @@
     ],
   },
   {
-    id: "d1-95", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-95", d: 1, lvl: 1, // 1.3 1-9
     en: "A regulation requires a company to store its encryption keys in dedicated, single-tenant hardware security modules that the company controls. Which service meets this requirement?",
     vi: "Một quy định yêu cầu công ty lưu khóa mã hóa trong hardware security module dành riêng (single-tenant) do công ty kiểm soát. Dịch vụ nào đáp ứng?",
     opts: [
@@ -1860,7 +1860,7 @@
     ],
   },
   {
-    id: "d1-98", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-98", d: 1, lvl: 1, // 1.3 1-9
     en: "A company wants to use a custom domain with HTTPS on an Amazon CloudFront distribution. The origin is in the eu-west-1 Region. In which Region must the company request the AWS Certificate Manager certificate for the distribution?",
     vi: "Một công ty muốn dùng tên miền riêng với HTTPS trên một CloudFront distribution. Origin nằm ở Region eu-west-1. Công ty phải yêu cầu chứng chỉ ACM cho distribution ở Region nào?",
     opts: [
@@ -1917,7 +1917,7 @@
     ],
   },
   {
-    id: "d1-101", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-101", d: 1, lvl: 1, // 1.3 1-9
     en: "A company enables automatic key rotation on a customer managed symmetric KMS key that encrypts data in several services. What is the effect on existing encrypted data and on applications that use the key?",
     vi: "Một công ty bật automatic key rotation cho một customer managed KMS key đối xứng đang mã hóa dữ liệu ở nhiều dịch vụ. Việc này ảnh hưởng thế nào tới dữ liệu đã mã hóa và ứng dụng đang dùng khóa?",
     opts: [
@@ -1936,7 +1936,7 @@
     ],
   },
   {
-    id: "d1-102", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-102", d: 1, lvl: 1, // 1.3 1-9
     en: "A company must make sure that all requests to an S3 bucket use HTTPS. Which solution enforces this requirement?",
     vi: "Một công ty phải bảo đảm mọi request tới một S3 bucket đều dùng HTTPS. Giải pháp nào ép được yêu cầu này?",
     opts: [
@@ -1955,7 +1955,7 @@
     ],
   },
   {
-    id: "d1-103", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-103", d: 1, lvl: 1, // 1.3 1-9
     en: "An administrator schedules the deletion of a customer managed KMS key. Two days later, the team discovers that an archive is still encrypted with that key. What should the team do?",
     vi: "Một quản trị viên đặt lịch xóa một customer managed KMS key. Hai ngày sau, đội phát hiện một kho lưu trữ vẫn đang mã hóa bằng khóa đó. Đội nên làm gì?",
     opts: [
@@ -1974,7 +1974,7 @@
     ],
   },
   {
-    id: "d1-104", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-104", d: 1, lvl: 1, // 1.3 1-9
     en: "A company wants all new Amazon EBS volumes in its account to be encrypted without relying on users to select the encryption option. The company operates in three Regions. What should a solutions architect do?",
     vi: "Một công ty muốn mọi EBS volume mới trong account đều được mã hóa mà không phụ thuộc việc người dùng chọn tùy chọn mã hóa. Công ty hoạt động ở ba Region. Solutions architect nên làm gì?",
     opts: [
@@ -2012,7 +2012,7 @@
     ],
   },
   {
-    id: "d1-106", d: 1, lvl: 2, // 1.3 1-9
+    id: "d1-106", d: 1, lvl: 1, // 1.3 1-9
     en: "A company imports a TLS certificate from a third-party certificate authority into AWS Certificate Manager and uses it on an Application Load Balancer. Which statements are correct? (Choose TWO.)",
     vi: "Một công ty import chứng chỉ TLS từ certificate authority bên thứ ba vào ACM và dùng trên Application Load Balancer. Phát biểu nào đúng? (Chọn 2.)",
     opts: [
@@ -2052,7 +2052,7 @@
     ],
   },
   {
-    id: "d1-108", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-108", d: 1, lvl: 1, // 1.3 1-10
     en: "A company needs to let an external partner download one private report from an S3 bucket for the next 24 hours. The partner has no AWS account. Which solution meets this requirement with the LEAST effort?",
     vi: "Một công ty cần cho đối tác bên ngoài tải một báo cáo private từ S3 bucket trong 24 giờ tới. Đối tác không có AWS account. Giải pháp nào ít công sức nhất?",
     opts: [
@@ -2128,7 +2128,7 @@
     ],
   },
   {
-    id: "d1-112", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-112", d: 1, lvl: 1, // 1.3 1-10
     en: "A company wants to make sure that no S3 bucket in any account of its organization can ever be made public, regardless of bucket policies that teams create. Which solution meets this requirement with the LEAST effort?",
     vi: "Một công ty muốn bảo đảm không S3 bucket nào ở bất kỳ account nào trong organization có thể bị mở public, bất kể bucket policy các đội tạo ra. Giải pháp nào ít công sức nhất?",
     opts: [
@@ -2185,7 +2185,7 @@
     ],
   },
   {
-    id: "d1-115", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-115", d: 1, lvl: 1, // 1.3 1-10
     en: "A company configures S3 Cross-Region Replication on a bucket that already contains 5 million objects. A week later, the team notices that only objects uploaded after the configuration exist in the destination bucket. How should the team replicate the existing objects?",
     vi: "Một công ty cấu hình S3 Cross-Region Replication trên bucket đã có sẵn 5 triệu object. Một tuần sau, đội nhận thấy bucket đích chỉ có các object upload sau khi cấu hình. Đội nên nhân bản các object có sẵn bằng cách nào?",
     opts: [
@@ -2204,7 +2204,7 @@
     ],
   },
   {
-    id: "d1-116", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-116", d: 1, lvl: 1, // 1.3 1-10
     en: "An employee accidentally overwrote and then deleted important objects in an S3 bucket. The company wants to be able to recover from such mistakes in the future. Which solution meets this requirement?",
     vi: "Một nhân viên lỡ ghi đè rồi xóa các object quan trọng trong một S3 bucket. Công ty muốn sau này phục hồi được khỏi những lỗi như vậy. Giải pháp nào đáp ứng?",
     opts: [
@@ -2223,7 +2223,7 @@
     ],
   },
   {
-    id: "d1-117", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-117", d: 1, lvl: 1, // 1.3 1-10
     en: "A company must be able to restore an Amazon DynamoDB table to its state at any second within the last two weeks after an application bug corrupts data. Which solution meets this requirement with the LEAST operational overhead?",
     vi: "Một công ty phải khôi phục được một bảng DynamoDB về trạng thái tại bất kỳ giây nào trong hai tuần gần nhất khi lỗi ứng dụng làm hỏng dữ liệu. Giải pháp nào ít công vận hành nhất?",
     opts: [
@@ -2261,7 +2261,7 @@
     ],
   },
   {
-    id: "d1-119", d: 1, lvl: 2, // 1.3 1-10
+    id: "d1-119", d: 1, lvl: 1, // 1.3 1-10
     en: "A company wants an additional safeguard so that object versions in a versioned S3 bucket cannot be permanently deleted with stolen access keys alone. Which statements about S3 MFA delete are correct? (Choose TWO.)",
     vi: "Một công ty muốn thêm lớp bảo vệ để các phiên bản object trong bucket có versioning không thể bị xóa vĩnh viễn chỉ bằng access key bị đánh cắp. Phát biểu nào về S3 MFA delete là đúng? (Chọn 2.)",
     opts: [

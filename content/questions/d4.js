@@ -61,7 +61,7 @@
     ],
   },
   {
-    id: "d4-4", d: 4, lvl: 2,
+    id: "d4-4", d: 4, lvl: 1,
     en: "A company was formed by merging 15 business units. Each unit has its own standalone AWS account, stores hundreds of terabytes in Amazon S3, and receives a separate invoice. The company wants to reduce its total Amazon S3 storage charges and receive a single invoice without changing any application. What should a solutions architect recommend?",
     vi: "Một công ty hình thành từ việc sáp nhập 15 đơn vị kinh doanh. Mỗi đơn vị có một AWS account độc lập, lưu hàng trăm terabyte trên Amazon S3 và nhận hóa đơn riêng. Công ty muốn giảm tổng tiền lưu trữ S3 và nhận một hóa đơn duy nhất mà không sửa ứng dụng nào. Solutions architect nên đề xuất gì?",
     opts: [
@@ -177,7 +177,7 @@
     ],
   },
   {
-    id: "d4-10", d: 4, lvl: 2,
+    id: "d4-10", d: 4, lvl: 1,
     en: "A bank must retain daily transaction log archives for 7 years. The archives are almost never read. When regulators request an archive, they give at least 48 hours of notice. Which Amazon S3 storage class meets these requirements at the LOWEST cost?",
     vi: "Một ngân hàng phải giữ các file lưu trữ log giao dịch hằng ngày trong 7 năm. Các file này gần như không bao giờ được đọc. Khi cơ quan quản lý yêu cầu một file, họ báo trước ít nhất 48 giờ. Storage class nào của Amazon S3 đáp ứng với chi phí THẤP NHẤT?",
     opts: [
@@ -236,7 +236,7 @@
     ],
   },
   {
-    id: "d4-13", d: 4, lvl: 2,
+    id: "d4-13", d: 4, lvl: 1,
     en: "A genomics institute stores a 300 TB research dataset in an Amazon S3 bucket. Partner universities download large parts of the dataset by using their own AWS accounts. The institute agrees to keep paying for storage but does not want to pay for the partners' requests and data downloads. Which solution meets these requirements?",
     vi: "Một viện nghiên cứu gen lưu bộ dữ liệu nghiên cứu 300 TB trong một S3 bucket. Các trường đại học đối tác tải những phần lớn của bộ dữ liệu bằng AWS account riêng của họ. Viện đồng ý tiếp tục trả tiền lưu trữ nhưng không muốn trả cho request và lượng dữ liệu đối tác tải về. Giải pháp nào đáp ứng?",
     opts: [
@@ -274,7 +274,7 @@
     ],
   },
   {
-    id: "d4-15", d: 4, lvl: 2,
+    id: "d4-15", d: 4, lvl: 1,
     en: "Field engineers upload 3 GB survey files to an Amazon S3 bucket in a nearby AWS Region over unstable mobile connections. Each file is sent as a single PUT request. Uploads often fail near the end and must restart from the beginning, which wastes time and mobile data. Which solution fixes the problem MOST cost-effectively?",
     vi: "Các kỹ sư hiện trường upload file khảo sát 3 GB lên một S3 bucket ở AWS Region gần đó qua kết nối di động chập chờn. Mỗi file được gửi bằng một PUT request duy nhất. Upload hay lỗi lúc gần xong và phải gửi lại từ đầu, tốn thời gian và dung lượng di động. Giải pháp nào khắc phục mà tiết kiệm NHẤT?",
     opts: [
@@ -371,7 +371,7 @@
     ],
   },
   {
-    id: "d4-20", d: 4, lvl: 2,
+    id: "d4-20", d: 4, lvl: 1,
     en: "For compliance, a company must keep the end-of-month Amazon EBS snapshot of each production volume for 5 years. These snapshots are almost never restored, and a restore that takes a few days is acceptable. Which solution is MOST cost-effective?",
     vi: "Để tuân thủ, một công ty phải giữ EBS snapshot cuối tháng của từng volume production trong 5 năm. Các snapshot này gần như không bao giờ được restore, và restore mất vài ngày cũng chấp nhận được. Giải pháp nào tiết kiệm NHẤT?",
     opts: [
@@ -390,7 +390,7 @@
     ],
   },
   {
-    id: "d4-21", d: 4, lvl: 2,
+    id: "d4-21", d: 4, lvl: 1,
     en: "A startup launches a new application on Amazon RDS for PostgreSQL. Data growth is unpredictable. The team wants to start with a small amount of allocated storage, avoid paying for unused storage, and prevent an outage that is caused by full storage. Which solution meets these requirements with the LEAST operational overhead?",
     vi: "Một startup ra mắt ứng dụng mới trên Amazon RDS for PostgreSQL. Tốc độ tăng dữ liệu không đoán được. Nhóm muốn bắt đầu với dung lượng cấp phát nhỏ, không trả tiền cho dung lượng chưa dùng, và tránh sự cố do đầy storage. Giải pháp nào đáp ứng với ÍT công vận hành NHẤT?",
     opts: [
@@ -487,7 +487,7 @@
     ],
   },
   {
-    id: "d4-26", d: 4, lvl: 2,
+    id: "d4-26", d: 4, lvl: 1,
     en: "A media company transcodes video files with a fleet of Amazon EC2 instances that pull jobs from an Amazon SQS queue. A job that fails is returned to the queue and can be processed again. The jobs have no strict deadline. The company wants to minimize compute costs. Which solution meets these requirements?",
     vi: "Một công ty truyền thông chuyển mã video bằng một nhóm EC2 instance lấy job từ một Amazon SQS queue. Job bị lỗi sẽ quay lại queue và được xử lý lại. Các job không có hạn chót chặt chẽ. Công ty muốn giảm chi phí compute xuống thấp nhất. Giải pháp nào đáp ứng các yêu cầu này?",
     opts: [
@@ -506,7 +506,7 @@
     ],
   },
   {
-    id: "d4-27", d: 4, lvl: 2,
+    id: "d4-27", d: 4, lvl: 1,
     en: "A company is migrating a commercial database to AWS. The company owns licenses that are bound to physical cores and wants to keep using them to avoid buying new licenses. The license terms require visibility into the sockets and cores of the underlying server. Which solution meets these requirements?",
     vi: "Một công ty đang chuyển một database thương mại lên AWS. Công ty sở hữu các license gắn với physical core và muốn tiếp tục dùng để không phải mua license mới. Điều khoản license yêu cầu thấy được số socket và core của server bên dưới. Giải pháp nào đáp ứng các yêu cầu này?",
     opts: [
@@ -525,7 +525,7 @@
     ],
   },
   {
-    id: "d4-28", d: 4, lvl: 2,
+    id: "d4-28", d: 4, lvl: 1,
     en: "An online retailer will run a two-week sales event. During the event, the application must be able to launch 40 additional c6i.2xlarge instances in a specific Availability Zone at any moment. The company does not want a 1-year or 3-year commitment. Which solution guarantees that the instances can be launched?",
     vi: "Một nhà bán lẻ trực tuyến sẽ tổ chức đợt bán hàng kéo dài hai tuần. Trong đợt này, ứng dụng phải launch được thêm 40 instance c6i.2xlarge trong một Availability Zone cụ thể vào bất kỳ lúc nào. Công ty không muốn cam kết 1 năm hay 3 năm. Giải pháp nào đảm bảo launch được các instance?",
     opts: [
@@ -584,7 +584,7 @@
     ],
   },
   {
-    id: "d4-31", d: 4, lvl: 2,
+    id: "d4-31", d: 4, lvl: 1,
     en: "A research team runs long simulations on Amazon EC2 Spot Instances. When an instance is interrupted, the simulation loses all progress and starts from the beginning. The team wants to keep using Spot Instances and reduce the amount of lost work with the LEAST operational overhead. Which solution meets these requirements?",
     vi: "Một nhóm nghiên cứu chạy các mô phỏng dài trên Amazon EC2 Spot Instances. Khi instance bị interrupt, mô phỏng mất toàn bộ tiến độ và chạy lại từ đầu. Nhóm muốn tiếp tục dùng Spot Instances và giảm lượng công việc bị mất với ít công vận hành nhất. Giải pháp nào đáp ứng các yêu cầu này?",
     opts: [
@@ -641,7 +641,7 @@
     ],
   },
   {
-    id: "d4-34", d: 4, lvl: 2,
+    id: "d4-34", d: 4, lvl: 1,
     en: "A company uses a bring your own license (BYOL) model for a commercial database on Amazon EC2 across 20 AWS accounts in an organization. An audit found that teams launched more instances than the number of licenses the company owns. The company wants to centrally track license usage and block launches that would exceed the license count. Which solution meets these requirements with the LEAST operational overhead?",
     vi: "Một công ty dùng mô hình bring your own license (BYOL) cho một database thương mại trên Amazon EC2 ở 20 AWS account trong một organization. Một đợt kiểm toán phát hiện các đội đã launch nhiều instance hơn số license công ty sở hữu. Công ty muốn theo dõi tập trung việc dùng license và chặn các lần launch làm vượt số license. Giải pháp nào đáp ứng với ít công vận hành nhất?",
     opts: [
@@ -679,7 +679,7 @@
     ],
   },
   {
-    id: "d4-36", d: 4, lvl: 2,
+    id: "d4-36", d: 4, lvl: 1,
     en: "A company has run a stable fleet of EC2 instances and AWS Fargate tasks on On-Demand pricing for 8 months. The finance team wants to know how much hourly commitment the company should purchase to reduce costs, based on its past usage. Which solution provides this information with the LEAST effort?",
     vi: "Một công ty đã chạy ổn định một nhóm EC2 instance và AWS Fargate task với giá On-Demand trong 8 tháng. Đội tài chính muốn biết công ty nên mua mức cam kết theo giờ là bao nhiêu để giảm chi phí, dựa trên mức dùng trong quá khứ. Giải pháp nào cung cấp thông tin này với ít công sức nhất?",
     opts: [
@@ -698,7 +698,7 @@
     ],
   },
   {
-    id: "d4-37", d: 4, lvl: 2,
+    id: "d4-37", d: 4, lvl: 1,
     en: "A company purchased a Compute Savings Plan last quarter. Since then, several teams have shut down workloads. The cloud operations team wants to be notified automatically when the company uses less than 90% of the Savings Plan commitment. Which solution meets this requirement?",
     vi: "Một công ty đã mua một Compute Savings Plan vào quý trước. Từ đó tới nay, vài đội đã tắt bớt workload. Đội vận hành cloud muốn được thông báo tự động khi công ty dùng ít hơn 90% mức cam kết của Savings Plan. Giải pháp nào đáp ứng yêu cầu này?",
     opts: [
@@ -717,7 +717,7 @@
     ],
   },
   {
-    id: "d4-38", d: 4, lvl: 2,
+    id: "d4-38", d: 4, lvl: 1,
     en: "A company has hundreds of EC2 instances across many accounts in AWS Organizations. Most instances were sized years ago, and the company suspects that many are larger than necessary. A solutions architect must identify the over-provisioned instances and obtain recommended instance types based on actual utilization. Which solution requires the LEAST operational overhead?",
     vi: "Một công ty có hàng trăm EC2 instance trên nhiều account trong AWS Organizations. Phần lớn instance được chọn kích cỡ từ nhiều năm trước, và công ty nghi rằng nhiều máy lớn hơn mức cần. Solutions architect phải xác định các instance over-provisioned và có được instance type đề xuất dựa trên mức sử dụng thực tế. Giải pháp nào tốn ít công vận hành nhất?",
     opts: [
@@ -736,7 +736,7 @@
     ],
   },
   {
-    id: "d4-39", d: 4, lvl: 2,
+    id: "d4-39", d: 4, lvl: 1,
     en: "A company plans to use EC2 hibernation for Linux instances that take a long time to load data into memory. Which conditions must be met so that the instances can hibernate? (Choose TWO.)",
     vi: "Một công ty dự định dùng EC2 hibernation cho các instance Linux mất nhiều thời gian nạp dữ liệu vào bộ nhớ. Những điều kiện nào phải được đáp ứng để các instance hibernate được? (Chọn 2.)",
     opts: [
@@ -757,7 +757,7 @@
     ],
   },
   {
-    id: "d4-40", d: 4, lvl: 2,
+    id: "d4-40", d: 4, lvl: 1,
     en: "A company runs a script on an EC2 instance that is always on. The script runs once every night, takes about 4 minutes, and generates a small report in Amazon S3. The instance does nothing else. The company wants to reduce costs and operational overhead. Which solution is MOST cost-effective?",
     vi: "Một công ty chạy một script trên một EC2 instance luôn bật. Script chạy mỗi đêm một lần, mất khoảng 4 phút và tạo một báo cáo nhỏ trên Amazon S3. Instance không làm gì khác. Công ty muốn giảm chi phí và công vận hành. Giải pháp nào tiết kiệm nhất?",
     opts: [
@@ -795,7 +795,7 @@
     ],
   },
   {
-    id: "d4-42", d: 4, lvl: 2,
+    id: "d4-42", d: 4, lvl: 1,
     en: "A company runs 12 HTTP microservices on Amazon ECS. Each microservice has its own Application Load Balancer and its own subdomain. Most of the load balancers handle very little traffic. A solutions architect must reduce load balancing costs with minimal changes to the application. Which solution meets these requirements?",
     vi: "Một công ty chạy 12 microservice HTTP trên Amazon ECS. Mỗi microservice có một Application Load Balancer riêng và một subdomain riêng. Phần lớn các load balancer xử lý rất ít traffic. Solutions architect phải giảm chi phí load balancing với thay đổi tối thiểu cho ứng dụng. Giải pháp nào đáp ứng các yêu cầu này?",
     opts: [
@@ -814,7 +814,7 @@
     ],
   },
   {
-    id: "d4-43", d: 4, lvl: 2,
+    id: "d4-43", d: 4, lvl: 1,
     en: "A company must send all traffic that enters its VPCs through a fleet of third-party firewall appliances that run on EC2 instances. The fleet is currently sized for peak traffic all the time. The company wants the fleet to scale with traffic and wants to distribute traffic across healthy appliances transparently. Which solution meets these requirements?",
     vi: "Một công ty phải cho mọi traffic đi vào các VPC qua một nhóm firewall appliance của bên thứ ba chạy trên EC2 instance. Hiện nhóm này luôn được đặt kích cỡ cho traffic cao điểm. Công ty muốn nhóm appliance co giãn theo traffic và muốn phân phối traffic tới các appliance khỏe mạnh một cách trong suốt. Giải pháp nào đáp ứng các yêu cầu này?",
     opts: [
@@ -854,7 +854,7 @@
     ],
   },
   {
-    id: "d4-45", d: 4, lvl: 2,
+    id: "d4-45", d: 4, lvl: 1,
     en: "A company runs an internal wiki on an m6i.2xlarge EC2 instance. AWS Compute Optimizer reports that the instance is over-provisioned: average CPU utilization is 4%, with short spikes to 60% a few times a day when pages are rebuilt. Memory utilization is low. Which instance choice is MOST cost-effective for this workload?",
     vi: "Một công ty chạy wiki nội bộ trên một EC2 instance m6i.2xlarge. AWS Compute Optimizer báo instance này over-provisioned: CPU utilization trung bình 4%, có các đợt tăng ngắn lên 60% vài lần mỗi ngày khi dựng lại trang. Mức dùng bộ nhớ thấp. Lựa chọn instance nào tiết kiệm nhất cho workload này?",
     opts: [
@@ -892,7 +892,7 @@
     ],
   },
 {
-    id: "d4-47", d: 4, lvl: 2,
+    id: "d4-47", d: 4, lvl: 1,
     en: "A startup is launching a mobile game and stores player profiles as key-value items in Amazon DynamoDB. The team cannot predict the traffic: it may be close to zero for days and then spike sharply after a marketing campaign. The team does not want to manage capacity. Which table configuration is MOST cost-effective?",
     vi: "Một startup sắp ra mắt game mobile và lưu hồ sơ người chơi dạng key-value trong Amazon DynamoDB. Đội không đoán được lưu lượng: có thể gần như bằng 0 nhiều ngày rồi tăng vọt sau một chiến dịch marketing. Đội không muốn quản lý capacity. Cấu hình bảng nào tiết kiệm nhất?",
     opts: [
@@ -911,7 +911,7 @@
     ],
   },
   {
-    id: "d4-48", d: 4, lvl: 2,
+    id: "d4-48", d: 4, lvl: 1,
     en: "A QA team uses an Amazon Aurora PostgreSQL database for a few hours each week, at times that cannot be predicted. The provisioned cluster currently runs 24/7. The database must become available automatically when a tester connects, and the application must keep using PostgreSQL. Which solution reduces cost with the LEAST operational overhead?",
     vi: "Đội QA dùng một database Amazon Aurora PostgreSQL vài giờ mỗi tuần, vào những lúc không đoán trước được. Cluster provisioned hiện chạy 24/7. Database phải tự sẵn sàng khi tester kết nối, và ứng dụng phải tiếp tục dùng PostgreSQL. Giải pháp nào giảm chi phí với ít công vận hành nhất?",
     opts: [
@@ -930,7 +930,7 @@
     ],
   },
   {
-    id: "d4-49", d: 4, lvl: 2,
+    id: "d4-49", d: 4, lvl: 1,
     en: "An application reads 150 items each second from an Amazon DynamoDB table in provisioned capacity mode. Each item is 7 KB. The application currently uses strongly consistent reads, but the business confirms that slightly stale data is acceptable. What is the LOWEST read capacity that the table needs for this workload?",
     vi: "Một ứng dụng đọc 150 item mỗi giây từ bảng Amazon DynamoDB ở provisioned capacity mode. Mỗi item 7 KB. Ứng dụng đang dùng strongly consistent read, nhưng nghiệp vụ xác nhận dữ liệu hơi cũ một chút vẫn chấp nhận được. Bảng cần read capacity THẤP NHẤT là bao nhiêu cho workload này?",
     opts: [
@@ -949,7 +949,7 @@
     ],
   },
   {
-    id: "d4-50", d: 4, lvl: 2,
+    id: "d4-50", d: 4, lvl: 1,
     en: "An online store runs its product catalog on an Amazon RDS for MySQL DB instance. Most of the database load comes from the same few read queries that run thousands of times each minute. Catalog data changes only a few times each day, and data that is a few minutes old is acceptable. CPU utilization on the DB instance is consistently high. Which solution reduces the database load MOST cost-effectively?",
     vi: "Một cửa hàng online chạy catalog sản phẩm trên DB instance Amazon RDS for MySQL. Phần lớn tải database đến từ cùng vài câu truy vấn đọc, chạy hàng nghìn lần mỗi phút. Dữ liệu catalog chỉ thay đổi vài lần mỗi ngày, và dữ liệu cũ vài phút vẫn chấp nhận được. CPU của DB instance luôn cao. Giải pháp nào giảm tải database tiết kiệm nhất?",
     opts: [
@@ -968,7 +968,7 @@
     ],
   },
   {
-    id: "d4-51", d: 4, lvl: 2,
+    id: "d4-51", d: 4, lvl: 1,
     en: "A company runs a production Amazon RDS for PostgreSQL database as a Multi-AZ DB instance deployment (one primary and one standby). Every night, long reporting queries slow down the transactional workload. The reporting tool only reads data and can use a different database endpoint. Which solution fixes the problem MOST cost-effectively with minimal changes?",
     vi: "Một công ty chạy database production Amazon RDS for PostgreSQL ở dạng Multi-AZ DB instance deployment (một primary và một standby). Mỗi đêm, các truy vấn báo cáo chạy lâu làm chậm workload giao dịch. Công cụ báo cáo chỉ đọc dữ liệu và có thể dùng một database endpoint khác. Giải pháp nào xử lý vấn đề tiết kiệm nhất với ít thay đổi nhất?",
     opts: [
@@ -987,7 +987,7 @@
     ],
   },
   {
-    id: "d4-52", d: 4, lvl: 2,
+    id: "d4-52", d: 4, lvl: 1,
     en: "An API runs on AWS Lambda and connects to an Amazon RDS for MySQL DB instance. During traffic spikes, hundreds of concurrent function invocations each open a new database connection, and the database returns \"too many connections\" errors. An engineer proposes moving to a DB instance class that is four times larger only to raise the connection limit. Which alternative solves the problem MORE cost-effectively?",
     vi: "Một API chạy trên AWS Lambda và kết nối tới DB instance Amazon RDS for MySQL. Khi lưu lượng tăng vọt, hàng trăm lần chạy function đồng thời, mỗi lần mở một kết nối database mới, và database trả lỗi \"too many connections\". Một kỹ sư đề xuất chuyển sang DB instance class lớn gấp bốn chỉ để tăng giới hạn kết nối. Phương án nào giải quyết vấn đề tiết kiệm hơn?",
     opts: [
@@ -1006,7 +1006,7 @@
     ],
   },
   {
-    id: "d4-53", d: 4, lvl: 2,
+    id: "d4-53", d: 4, lvl: 1,
     en: "A financial company must keep a monthly backup of its Amazon RDS databases and Amazon DynamoDB tables for 7 years. The databases are spread across several AWS accounts. The company wants one place to define backup frequency and retention, with the LEAST operational overhead. Which solution meets these requirements?",
     vi: "Một công ty tài chính phải giữ bản backup hằng tháng của các database Amazon RDS và các bảng Amazon DynamoDB trong 7 năm. Các database nằm rải ở nhiều tài khoản AWS. Công ty muốn có một nơi duy nhất để đặt tần suất backup và thời gian giữ, với ít công vận hành nhất. Giải pháp nào đáp ứng?",
     opts: [
@@ -1065,7 +1065,7 @@
     ],
   },
   {
-    id: "d4-56", d: 4, lvl: 2,
+    id: "d4-56", d: 4, lvl: 1,
     en: "A team is building a new order service that needs a relational database with ACID transactions. The team's existing code, tooling, and skills are based on PostgreSQL, and the code uses PostgreSQL-specific extensions. The company wants to avoid database license fees and wants the LEAST operational overhead. Which database should a solutions architect recommend?",
     vi: "Một đội đang xây dịch vụ đơn hàng mới, cần relational database có ACID transaction. Code, công cụ và kỹ năng sẵn có của đội đều dựa trên PostgreSQL, và code dùng các extension riêng của PostgreSQL. Công ty muốn tránh phí licence database và muốn ít công vận hành nhất. Solutions architect nên đề xuất database nào?",
     opts: [
@@ -1084,7 +1084,7 @@
     ],
   },
   {
-    id: "d4-57", d: 4, lvl: 2,
+    id: "d4-57", d: 4, lvl: 1,
     en: "Analysts run aggregation queries over 3 years of sales data (billions of rows) on an Amazon RDS for MySQL read replica. Each query reads only a few columns. The replica has already been scaled to a very large instance class, but the queries are still slow. The analysis runs for only a few hours at the end of each month. Which solution is MOST cost-effective?",
     vi: "Các analyst chạy truy vấn tổng hợp trên 3 năm dữ liệu bán hàng (hàng tỷ dòng) ở một read replica Amazon RDS for MySQL. Mỗi truy vấn chỉ đọc vài cột. Replica đã được nâng lên instance class rất lớn nhưng truy vấn vẫn chậm. Việc phân tích chỉ chạy vài giờ vào cuối mỗi tháng. Giải pháp nào tiết kiệm nhất?",
     opts: [
@@ -1103,7 +1103,7 @@
     ],
   },
   {
-    id: "d4-58", d: 4, lvl: 2,
+    id: "d4-58", d: 4, lvl: 1,
     en: "A retail application reads product details from an Amazon DynamoDB table in provisioned capacity mode. During flash sales, the same few product keys are read repeatedly, and the team keeps raising the read capacity to avoid throttling. Eventually consistent reads are acceptable. The team wants lower read costs and faster responses with minimal changes to the application code. Which solution meets these requirements?",
     vi: "Một ứng dụng bán lẻ đọc chi tiết sản phẩm từ bảng Amazon DynamoDB ở provisioned capacity mode. Trong các đợt flash sale, cùng vài key sản phẩm bị đọc lặp đi lặp lại, và đội cứ phải tăng read capacity để khỏi bị throttling. Eventually consistent read là chấp nhận được. Đội muốn giảm chi phí đọc và phản hồi nhanh hơn, với ít thay đổi code ứng dụng nhất. Giải pháp nào đáp ứng?",
     opts: [
@@ -1141,7 +1141,7 @@
     ],
   },
   {
-    id: "d4-60", d: 4, lvl: 2,
+    id: "d4-60", d: 4, lvl: 1,
     en: "A company stores 5 years of order history in an Amazon DynamoDB table. The items are rarely read, and storage is by far the largest part of the table's cost. The data must stay in the table and remain immediately readable through the existing DynamoDB API calls. Which change reduces cost with the LEAST effort?",
     vi: "Một công ty lưu 5 năm lịch sử đơn hàng trong một bảng Amazon DynamoDB. Các item hiếm khi được đọc, và storage chiếm phần lớn nhất trong chi phí của bảng. Dữ liệu phải ở lại trong bảng và vẫn đọc được ngay qua các lệnh gọi DynamoDB API hiện có. Thay đổi nào giảm chi phí với ít công sức nhất?",
     opts: [
@@ -1219,7 +1219,7 @@
     ],
   },
   {
-    id: "d4-64", d: 4, lvl: 2,
+    id: "d4-64", d: 4, lvl: 1,
     en: "A production web application runs on EC2 instances in private subnets across three Availability Zones. The instances must call a third-party payment API on the internet and must not be reachable from the internet. Outbound access must continue to work for the remaining zones if one Availability Zone fails. Which solution meets these requirements with the LEAST operational overhead?",
     vi: "Một ứng dụng web production chạy trên EC2 trong private subnet ở ba Availability Zone. Các instance phải gọi API thanh toán của bên thứ ba trên internet và không được để internet kết nối vào. Nếu một Availability Zone hỏng, các zone còn lại vẫn phải đi ra ngoài được. Giải pháp nào đáp ứng với ÍT công vận hành nhất?",
     opts: [
@@ -1297,7 +1297,7 @@
     ],
   },
   {
-    id: "d4-68", d: 4, lvl: 2,
+    id: "d4-68", d: 4, lvl: 1,
     en: "An analytics company runs application servers and a self-managed cache on EC2 instances in the same VPC and the same Availability Zone. The application connects to the cache by using the cache instance's Elastic IP address. The monthly bill shows unexpected data transfer charges for traffic between these instances. Which change removes these charges?",
     vi: "Một công ty phân tích dữ liệu chạy application server và một cache tự quản lý trên EC2 trong cùng VPC và cùng Availability Zone. Ứng dụng kết nối tới cache bằng Elastic IP của instance cache. Hóa đơn hằng tháng có khoản data transfer ngoài dự kiến cho lưu lượng giữa các instance này. Thay đổi nào loại bỏ khoản phí đó?",
     opts: [
@@ -1316,7 +1316,7 @@
     ],
   },
   {
-    id: "d4-69", d: 4, lvl: 2,
+    id: "d4-69", d: 4, lvl: 1,
     en: "A research company stores 50 TB of raw data in an Amazon S3 bucket in the eu-west-1 Region. Its data science team runs a daily processing cluster on EC2 instances in the us-east-1 Region that reads the entire dataset. There is no requirement to run the cluster in a specific Region. The bill shows large inter-Region data transfer charges. Which solution is MOST cost-effective?",
     vi: "Một công ty nghiên cứu lưu 50 TB dữ liệu thô trong một bucket Amazon S3 ở Region eu-west-1. Đội data science chạy cluster xử lý hằng ngày trên EC2 ở Region us-east-1 và đọc toàn bộ dataset. Không có yêu cầu phải chạy cluster ở Region nào. Hóa đơn có khoản data transfer liên Region rất lớn. Giải pháp nào TIẾT KIỆM nhất?",
     opts: [
@@ -1335,7 +1335,7 @@
     ],
   },
   {
-    id: "d4-70", d: 4, lvl: 2,
+    id: "d4-70", d: 4, lvl: 1,
     en: "A company has two VPCs in the same Region and the same account: an application VPC and a shared-services VPC. They exchange about 30 TB of data each month over private IP addresses. The company has no on-premises network and does not plan to add more VPCs. Which connectivity option is MOST cost-effective?",
     vi: "Một công ty có hai VPC trong cùng Region và cùng account: VPC ứng dụng và VPC shared-services. Hai VPC trao đổi khoảng 30 TB dữ liệu mỗi tháng qua private IP. Công ty không có mạng on-premises và không định thêm VPC. Lựa chọn kết nối nào TIẾT KIỆM nhất?",
     opts: [
@@ -1375,7 +1375,7 @@
     ],
   },
 {
-    id: "d4-72", d: 4, lvl: 2,
+    id: "d4-72", d: 4, lvl: 1,
     en: "An e-learning company serves lesson videos and static files from EC2 instances behind an Application Load Balancer to students in many countries. Data transfer out charges and CPU usage on the instances are both high, and the same files are requested repeatedly. Which solution reduces cost with the LEAST change to the application?",
     vi: "Một công ty e-learning phục vụ video bài giảng và file tĩnh từ EC2 đứng sau một Application Load Balancer cho học viên ở nhiều nước. Phí data transfer out và mức dùng CPU của instance đều cao, và cùng một file được yêu cầu lặp đi lặp lại. Giải pháp nào giảm chi phí mà ÍT phải sửa ứng dụng nhất?",
     opts: [
@@ -1432,7 +1432,7 @@
     ],
   },
   {
-    id: "d4-75", d: 4, lvl: 2,
+    id: "d4-75", d: 4, lvl: 1,
     en: "A video startup delivers content through an Amazon CloudFront distribution. Almost all of its viewers are located in two neighboring geographic areas. The startup wants to lower its CloudFront delivery cost and accepts slower performance for the few viewers elsewhere, who must still be able to watch. What should a solutions architect do?",
     vi: "Một startup video phân phối nội dung qua một distribution Amazon CloudFront. Gần như toàn bộ người xem nằm ở hai khu vực địa lý cạnh nhau. Startup muốn giảm chi phí phân phối của CloudFront và chấp nhận hiệu năng chậm hơn cho số ít người xem ở nơi khác, nhưng họ vẫn phải xem được. Solutions architect nên làm gì?",
     opts: [
@@ -1470,7 +1470,7 @@
     ],
   },
   {
-    id: "d4-77", d: 4, lvl: 2,
+    id: "d4-77", d: 4, lvl: 1,
     en: "A company runs 12 HTTP microservices on Amazon ECS. Each microservice has its own Application Load Balancer and its own subdomain. Most of the load balancers handle very little traffic. The company wants to reduce load balancing cost without changing the microservices. What should a solutions architect recommend?",
     vi: "Một công ty chạy 12 microservice HTTP trên Amazon ECS. Mỗi microservice có một Application Load Balancer riêng và một subdomain riêng. Phần lớn load balancer xử lý rất ít lưu lượng. Công ty muốn giảm chi phí load balancing mà không sửa các microservice. Solutions architect nên đề xuất gì?",
     opts: [
@@ -1489,7 +1489,7 @@
     ],
   },
   {
-    id: "d4-78", d: 4, lvl: 2,
+    id: "d4-78", d: 4, lvl: 1,
     en: "A company hosts its website behind an Application Load Balancer and manages the domain example.com in an Amazon Route 53 public hosted zone. Users must reach the site at the root domain example.com. The company wants to avoid paying for DNS queries where possible and wants no servers to manage. Which record should a solutions architect create?",
     vi: "Một công ty đặt website sau một Application Load Balancer và quản lý tên miền example.com trong một public hosted zone của Amazon Route 53. Người dùng phải vào được trang ở tên miền gốc example.com. Công ty muốn tránh trả tiền DNS query khi có thể và không muốn quản lý máy chủ nào. Solutions architect nên tạo bản ghi nào?",
     opts: [
@@ -1508,7 +1508,7 @@
     ],
   },
   {
-    id: "d4-79", d: 4, lvl: 2,
+    id: "d4-79", d: 4, lvl: 1,
     en: "A SaaS company exposes a REST API through Amazon API Gateway with AWS Lambda integrations to several partners. A bug in one partner's integration floods the API with requests, which increases Lambda cost and slows down the other partners. The company needs request rate limits and monthly request quotas for each partner with the LEAST development effort. What should a solutions architect do?",
     vi: "Một công ty SaaS cung cấp REST API qua Amazon API Gateway tích hợp AWS Lambda cho một số đối tác. Lỗi trong phần tích hợp của một đối tác làm API bị dồn request, khiến chi phí Lambda tăng và các đối tác khác bị chậm. Công ty cần giới hạn tốc độ request và quota request hằng tháng cho từng đối tác với ÍT công phát triển nhất. Solutions architect nên làm gì?",
     opts: [

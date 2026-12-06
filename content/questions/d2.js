@@ -4,7 +4,7 @@
  * ans = chỉ số đáp án đúng (từ 0), exp = giải thích chung, why = lý do cho từng lựa chọn. Task statement + bài học: content/tags.js. */
 (window.CLF = window.CLF || {}).questions = (window.CLF.questions || []).concat([
   {
-    id: "d2-1", d: 2, lvl: 2,
+    id: "d2-1", d: 2, lvl: 1,
     en: "A company runs a web application on Amazon EC2 instances in an Auto Scaling group behind an Application Load Balancer. User session data is stored in memory on each instance. Users report that they are logged out whenever the group scales in. The company can modify the application. Which solution resolves the issue and keeps the web tier scalable?",
     vi: "Một công ty chạy ứng dụng web trên các EC2 instance trong Auto Scaling group phía sau Application Load Balancer. Dữ liệu session của người dùng được lưu trong bộ nhớ của từng instance. Người dùng báo bị đăng xuất mỗi khi nhóm scale in. Công ty có thể sửa ứng dụng. Giải pháp nào khắc phục vấn đề và giữ cho tầng web co giãn được?",
     opts: [
@@ -42,7 +42,7 @@
     ],
   },
   {
-    id: "d2-3", d: 2, lvl: 2,
+    id: "d2-3", d: 2, lvl: 1,
     en: "An application on EC2 instances in an Auto Scaling group across three Availability Zones lets users upload documents. The documents are saved on the local EBS volume of the instance that receives the upload, so users often cannot find their files on later requests. The application expects a standard POSIX file path, and the company wants minimal code changes. What should a solutions architect recommend?",
     vi: "Một ứng dụng chạy trên EC2 trong Auto Scaling group trải ba Availability Zone cho phép người dùng tải tài liệu lên. Tài liệu được lưu trên EBS volume cục bộ của instance nhận upload, nên ở các request sau người dùng thường không thấy file. Ứng dụng cần đường dẫn file POSIX chuẩn và công ty muốn sửa code ít nhất. Solutions architect nên đề xuất gì?",
     opts: [
@@ -61,7 +61,7 @@
     ],
   },
   {
-    id: "d2-4", d: 2, lvl: 2,
+    id: "d2-4", d: 2, lvl: 1,
     en: "An order service calls an invoice service synchronously over HTTP. During peak hours the invoice service becomes slow, and the order service starts to time out and lose orders. Invoices do not need to be generated immediately. Which change makes the architecture MOST resilient?",
     vi: "Dịch vụ đặt hàng gọi đồng bộ dịch vụ hoá đơn qua HTTP. Giờ cao điểm dịch vụ hoá đơn chậm lại, dịch vụ đặt hàng bắt đầu timeout và mất đơn. Hoá đơn không cần được tạo ngay lập tức. Thay đổi nào làm kiến trúc bền vững nhất?",
     opts: [
@@ -80,7 +80,7 @@
     ],
   },
   {
-    id: "d2-5", d: 2, lvl: 2,
+    id: "d2-5", d: 2, lvl: 1,
     en: "A company is redesigning a monolithic application as microservices. Which design principles should the solutions architect apply? (Choose TWO.)",
     vi: "Một công ty thiết kế lại ứng dụng nguyên khối thành microservices. Solutions architect nên áp dụng những nguyên tắc thiết kế nào? (Chọn 2.)",
     opts: [
@@ -101,7 +101,7 @@
     ],
   },
   {
-    id: "d2-6", d: 2, lvl: 2,
+    id: "d2-6", d: 2, lvl: 1,
     en: "A commercial database engine runs on a single Amazon EC2 instance. The vendor license does not support clustering, and write performance is limited by CPU and memory. The company accepts a short maintenance window. How should the solutions architect scale this database?",
     vi: "Một database thương mại chạy trên một Amazon EC2 instance. Giấy phép của hãng không hỗ trợ cluster, và hiệu năng ghi bị giới hạn bởi CPU và bộ nhớ. Công ty chấp nhận một khoảng bảo trì ngắn. Solutions architect nên scale database này thế nào?",
     opts: [
@@ -120,7 +120,7 @@
     ],
   },
   {
-    id: "d2-7", d: 2, lvl: 2,
+    id: "d2-7", d: 2, lvl: 1,
     en: "A solutions architect is designing a three-tier web application that must scale each tier independently and must not expose the application servers to the internet. Which architecture meets these requirements?",
     vi: "Một solutions architect thiết kế ứng dụng web ba tầng, mỗi tầng phải scale độc lập và máy chủ ứng dụng không được lộ ra internet. Kiến trúc nào đáp ứng?",
     opts: [
@@ -139,7 +139,7 @@
     ],
   },
   {
-    id: "d2-8", d: 2, lvl: 2,
+    id: "d2-8", d: 2, lvl: 1,
     en: "A video rendering application on EC2 needs very fast local scratch space for temporary files that are recreated on every job. The data does not need to survive an instance stop. Which storage option is MOST suitable?",
     vi: "Một ứng dụng render video trên EC2 cần vùng nhớ tạm cục bộ rất nhanh cho các file tạm được tạo lại ở mỗi job. Dữ liệu không cần tồn tại sau khi instance dừng. Lựa chọn lưu trữ nào phù hợp nhất?",
     opts: [
@@ -158,7 +158,7 @@
     ],
   },
   {
-    id: "d2-9", d: 2, lvl: 2,
+    id: "d2-9", d: 2, lvl: 1,
     en: "A startup expects unpredictable traffic for a new REST backend, ranging from zero requests at night to thousands per second during campaigns. The team has no operations staff and wants to pay only for actual use. Which architecture should a solutions architect recommend?",
     vi: "Một startup dự kiến lưu lượng khó đoán cho backend REST mới: từ không có request ban đêm tới hàng nghìn request mỗi giây khi có chiến dịch. Nhóm không có người vận hành và chỉ muốn trả tiền theo mức dùng thực tế. Solutions architect nên đề xuất kiến trúc nào?",
     opts: [
@@ -196,7 +196,7 @@
     ],
   },
   {
-    id: "d2-11", d: 2, lvl: 2,
+    id: "d2-11", d: 2, lvl: 1,
     en: "A payment system must process transactions for each customer account strictly in the order they were submitted, and a transaction must never be processed more than once. Which solution meets these requirements?",
     vi: "Một hệ thống thanh toán phải xử lý giao dịch của từng tài khoản khách hàng đúng theo thứ tự gửi, và một giao dịch không bao giờ được xử lý quá một lần. Giải pháp nào đáp ứng?",
     opts: [
@@ -234,7 +234,7 @@
     ],
   },
   {
-    id: "d2-13", d: 2, lvl: 2,
+    id: "d2-13", d: 2, lvl: 1,
     en: "An application publishes all order events to one Amazon SNS topic. A new fraud-detection service subscribes with an Amazon SQS queue but needs only orders above a certain amount. The company wants the LEAST operational effort and no changes to the publisher. What should the solutions architect do?",
     vi: "Một ứng dụng publish mọi sự kiện đơn hàng vào một Amazon SNS topic. Dịch vụ phát hiện gian lận mới đăng ký bằng một hàng đợi Amazon SQS nhưng chỉ cần các đơn trên một mức tiền nhất định. Công ty muốn ít công vận hành nhất và không sửa publisher. Solutions architect nên làm gì?",
     opts: [
@@ -274,7 +274,7 @@
     ],
   },
   {
-    id: "d2-15", d: 2, lvl: 2,
+    id: "d2-15", d: 2, lvl: 1,
     en: "A company is migrating an on-premises Java application to AWS. The application uses a message broker through JMS and AMQP. The company wants a managed service and does not want to rewrite the messaging code. Which service should the solutions architect choose?",
     vi: "Một công ty di chuyển ứng dụng Java on-premises lên AWS. Ứng dụng dùng message broker qua JMS và AMQP. Công ty muốn một dịch vụ được quản lý và không muốn viết lại code nhắn tin. Solutions architect nên chọn dịch vụ nào?",
     opts: [
@@ -331,7 +331,7 @@
     ],
   },
   {
-    id: "d2-18", d: 2, lvl: 2,
+    id: "d2-18", d: 2, lvl: 1,
     en: "A team wants to process messages from an Amazon SQS queue with the LEAST operational overhead. Processing one message takes about 10 seconds, and the volume varies widely during the day. Which solution should the solutions architect recommend?",
     vi: "Một nhóm muốn xử lý message từ hàng đợi Amazon SQS với ít công vận hành nhất. Xử lý một message mất khoảng 10 giây, và khối lượng thay đổi mạnh trong ngày. Solutions architect nên đề xuất giải pháp nào?",
     opts: [
@@ -350,7 +350,7 @@
     ],
   },
   {
-    id: "d2-19", d: 2, lvl: 2,
+    id: "d2-19", d: 2, lvl: 1,
     en: "Which statements about Amazon SQS and Amazon SNS are correct? (Choose TWO.)",
     vi: "Những phát biểu nào về Amazon SQS và Amazon SNS là đúng? (Chọn 2.)",
     opts: [
@@ -409,7 +409,7 @@
     ],
   },
   {
-    id: "d2-22", d: 2, lvl: 2,
+    id: "d2-22", d: 2, lvl: 1,
     en: "A company wants to run a cleanup AWS Lambda function every night at 01:00. The company does not want to manage any servers. Which solution is MOST appropriate?",
     vi: "Một công ty muốn chạy một hàm AWS Lambda dọn dẹp mỗi đêm lúc 01:00. Công ty không muốn quản lý máy chủ nào. Giải pháp nào phù hợp nhất?",
     opts: [
@@ -428,7 +428,7 @@
     ],
   },
   {
-    id: "d2-23", d: 2, lvl: 2,
+    id: "d2-23", d: 2, lvl: 1,
     en: "A security team wants an AWS Lambda function to run automatically whenever any Amazon EC2 instance in the account enters the stopped state. Which solution requires the LEAST effort?",
     vi: "Đội bảo mật muốn một hàm AWS Lambda tự chạy mỗi khi có Amazon EC2 instance bất kỳ trong account chuyển sang trạng thái stopped. Giải pháp nào tốn ít công sức nhất?",
     opts: [
@@ -447,7 +447,7 @@
     ],
   },
   {
-    id: "d2-24", d: 2, lvl: 2,
+    id: "d2-24", d: 2, lvl: 1,
     en: "A sales team uses Salesforce. A company wants to copy new Salesforce records to an Amazon S3 data lake every hour, with field mapping and filtering, and without writing or maintaining integration code. Which service should the solutions architect use?",
     vi: "Đội bán hàng dùng Salesforce. Công ty muốn sao chép các bản ghi Salesforce mới vào data lake trên Amazon S3 mỗi giờ, có ánh xạ trường và lọc dữ liệu, mà không viết hay bảo trì code tích hợp. Solutions architect nên dùng dịch vụ nào?",
     opts: [
@@ -466,7 +466,7 @@
     ],
   },
   {
-    id: "d2-25", d: 2, lvl: 2,
+    id: "d2-25", d: 2, lvl: 1,
     en: "A company wants to decide between AWS Step Functions Standard and Express workflows. Which statements are correct? (Choose TWO.)",
     vi: "Một công ty đang chọn giữa AWS Step Functions Standard và Express workflow. Những phát biểu nào đúng? (Chọn 2.)",
     opts: [
@@ -525,7 +525,7 @@
     ],
   },
   {
-    id: "d2-28", d: 2, lvl: 2,
+    id: "d2-28", d: 2, lvl: 1,
     en: "A team fixed a bug in a consumer that had been discarding order events for two hours. The events were sent to an Amazon EventBridge custom event bus. The team wants to be able to reprocess past events after incidents like this in the future. What should the solutions architect configure?",
     vi: "Một nhóm vừa sửa lỗi ở consumer đã bỏ mất các sự kiện đơn hàng trong hai giờ. Sự kiện được gửi vào một custom event bus của Amazon EventBridge. Nhóm muốn sau này có thể xử lý lại các sự kiện cũ sau những sự cố như vậy. Solutions architect nên cấu hình gì?",
     opts: [
@@ -563,7 +563,7 @@
     ],
   },
   {
-    id: "d2-30", d: 2, lvl: 2,
+    id: "d2-30", d: 2, lvl: 1,
     en: "A company exposes a public REST API through Amazon API Gateway. Partners are on Basic and Premium plans, and each plan must have its own request rate limit and monthly quota. Which API Gateway feature should the solutions architect use?",
     vi: "Một công ty cung cấp REST API công khai qua Amazon API Gateway. Các đối tác thuộc gói Basic và Premium, mỗi gói phải có giới hạn tốc độ request và quota hằng tháng riêng. Solutions architect nên dùng tính năng nào của API Gateway?",
     opts: [
@@ -582,7 +582,7 @@
     ],
   },
   {
-    id: "d2-31", d: 2, lvl: 2,
+    id: "d2-31", d: 2, lvl: 1,
     en: "A product-catalog API built with Amazon API Gateway (REST API) and AWS Lambda returns the same data for most requests, and the catalog changes once a day. The company wants to reduce Lambda invocations and response latency with the LEAST effort. What should the solutions architect do?",
     vi: "Một API danh mục sản phẩm dựng bằng Amazon API Gateway (REST API) và AWS Lambda trả về cùng dữ liệu cho hầu hết request, và danh mục thay đổi mỗi ngày một lần. Công ty muốn giảm số lần gọi Lambda và độ trễ phản hồi với ít công sức nhất. Solutions architect nên làm gì?",
     opts: [
@@ -601,7 +601,7 @@
     ],
   },
   {
-    id: "d2-32", d: 2, lvl: 2,
+    id: "d2-32", d: 2, lvl: 1,
     en: "A solutions architect is evaluating AWS Lambda for several workloads. Which workloads are a good fit for Lambda? (Choose TWO.)",
     vi: "Một solutions architect đang đánh giá AWS Lambda cho một số workload. Những workload nào phù hợp với Lambda? (Chọn 2.)",
     opts: [
@@ -622,7 +622,7 @@
     ],
   },
   {
-    id: "d2-33", d: 2, lvl: 2,
+    id: "d2-33", d: 2, lvl: 1,
     en: "An AWS Lambda function behind Amazon API Gateway connects to an Amazon Aurora MySQL database. During traffic peaks, the function scales to hundreds of concurrent executions and the database rejects new connections. Which solution fixes the problem with the LEAST application change?",
     vi: "Một hàm AWS Lambda phía sau Amazon API Gateway kết nối tới database Amazon Aurora MySQL. Lúc cao điểm, hàm scale lên hàng trăm bản chạy đồng thời và database từ chối kết nối mới. Giải pháp nào khắc phục với ít thay đổi ứng dụng nhất?",
     opts: [
@@ -660,7 +660,7 @@
     ],
   },
   {
-    id: "d2-35", d: 2, lvl: 2,
+    id: "d2-35", d: 2, lvl: 1,
     en: "A mobile game needs a serverless backend that can push score updates from the server to connected players in real time over a persistent two-way connection. Which solution should the solutions architect choose?",
     vi: "Một game mobile cần backend serverless có thể đẩy cập nhật điểm từ server tới người chơi đang kết nối theo thời gian thực qua kết nối hai chiều giữ lâu. Solutions architect nên chọn giải pháp nào?",
     opts: [
@@ -698,7 +698,7 @@
     ],
   },
   {
-    id: "d2-37", d: 2, lvl: 2,
+    id: "d2-37", d: 2, lvl: 1,
     en: "An AWS Lambda function is invoked asynchronously by Amazon S3 events. Occasionally the function fails for certain objects even after the automatic retries. The company must keep a record of every failed event for later analysis. What should the solutions architect configure?",
     vi: "Một hàm AWS Lambda được gọi bất đồng bộ bởi sự kiện Amazon S3. Thỉnh thoảng hàm lỗi với một số object ngay cả sau các lần tự retry. Công ty phải giữ bản ghi của mọi sự kiện thất bại để phân tích sau. Solutions architect nên cấu hình gì?",
     opts: [
@@ -757,7 +757,7 @@
     ],
   },
   {
-    id: "d2-40", d: 2, lvl: 2,
+    id: "d2-40", d: 2, lvl: 1,
     en: "A company wants to run a containerized web application on AWS. The team has no Kubernetes experience and wants to avoid provisioning, patching and scaling servers. Which solution has the LEAST operational overhead?",
     vi: "Một công ty muốn chạy ứng dụng web dạng container trên AWS. Nhóm chưa có kinh nghiệm Kubernetes và muốn tránh việc cấp phát, vá và scale máy chủ. Giải pháp nào ít công vận hành nhất?",
     opts: [
@@ -776,7 +776,7 @@
     ],
   },
   {
-    id: "d2-41", d: 2, lvl: 2,
+    id: "d2-41", d: 2, lvl: 1,
     en: "A company runs its microservices on a self-managed Kubernetes cluster on premises and uses open-source Kubernetes tooling and manifests. The company wants to migrate to AWS with minimal changes and wants AWS to operate the control plane. Which service should the solutions architect recommend?",
     vi: "Một công ty chạy microservices trên cụm Kubernetes tự quản ở on-premises, dùng công cụ và manifest Kubernetes mã nguồn mở. Công ty muốn chuyển lên AWS với ít thay đổi nhất và muốn AWS vận hành control plane. Solutions architect nên đề xuất dịch vụ nào?",
     opts: [
@@ -854,7 +854,7 @@
     ],
   },
   {
-    id: "d2-45", d: 2, lvl: 2,
+    id: "d2-45", d: 2, lvl: 1,
     en: "A company builds container images in a CI pipeline and deploys them to Amazon ECS. It needs a managed place to store the images with IAM-based access control, vulnerability scanning and automatic cleanup of old images. Which service should it use?",
     vi: "Một công ty build container image trong pipeline CI và deploy lên Amazon ECS. Công ty cần nơi lưu image được quản lý, có phân quyền bằng IAM, quét lỗ hổng và tự dọn image cũ. Nên dùng dịch vụ nào?",
     opts: [
@@ -873,7 +873,7 @@
     ],
   },
   {
-    id: "d2-46", d: 2, lvl: 2,
+    id: "d2-46", d: 2, lvl: 1,
     en: "A company runs ten microservices as Amazon ECS services. Requests to /orders/* must reach the order service and requests to /users/* must reach the user service, using a single public entry point. Each service must scale independently. Which solution should the solutions architect use?",
     vi: "Một công ty chạy mười microservice dưới dạng Amazon ECS service. Request tới /orders/* phải đến dịch vụ order và request tới /users/* phải đến dịch vụ user, dùng một cửa vào công khai duy nhất. Mỗi dịch vụ phải scale độc lập. Solutions architect nên dùng giải pháp nào?",
     opts: [
@@ -911,7 +911,7 @@
     ],
   },
   {
-    id: "d2-48", d: 2, lvl: 2,
+    id: "d2-48", d: 2, lvl: 1,
     en: "An Amazon ECS service on AWS Fargate serves an API behind an Application Load Balancer. Traffic varies during the day. The company wants the number of tasks to follow demand automatically. What should the solutions architect configure?",
     vi: "Một Amazon ECS service trên AWS Fargate phục vụ API phía sau Application Load Balancer. Lưu lượng thay đổi trong ngày. Công ty muốn số task tự động bám theo nhu cầu. Solutions architect nên cấu hình gì?",
     opts: [
@@ -949,7 +949,7 @@
     ],
   },
   {
-    id: "d2-50", d: 2, lvl: 2,
+    id: "d2-50", d: 2, lvl: 1,
     en: "A web application on EC2 instances in an Auto Scaling group has traffic that changes unpredictably during the day. The company wants the group to keep average CPU utilization near 50% with the simplest possible configuration. Which scaling policy should be used?",
     vi: "Một ứng dụng web trên EC2 trong Auto Scaling group có lưu lượng thay đổi khó đoán trong ngày. Công ty muốn nhóm giữ CPU trung bình quanh 50% với cấu hình đơn giản nhất. Nên dùng scaling policy nào?",
     opts: [
@@ -1006,7 +1006,7 @@
     ],
   },
   {
-    id: "d2-53", d: 2, lvl: 2,
+    id: "d2-53", d: 2, lvl: 1,
     en: "A company wants to choose load balancers for two workloads: (1) HTTPS microservices that need host-based routing and AWS WAF, and (2) third-party virtual firewall appliances that must inspect all traffic entering the VPC. Which load balancers should the solutions architect select? (Choose TWO.)",
     vi: "Một công ty cần chọn load balancer cho hai workload: (1) microservices HTTPS cần định tuyến theo host và AWS WAF, (2) các thiết bị firewall ảo của bên thứ ba phải kiểm tra mọi traffic vào VPC. Solutions architect nên chọn những load balancer nào? (Chọn 2.)",
     opts: [
@@ -1065,7 +1065,7 @@
     ],
   },
   {
-    id: "d2-56", d: 2, lvl: 2,
+    id: "d2-56", d: 2, lvl: 1,
     en: "Before an instance in an Auto Scaling group is terminated, the company must upload its application logs to Amazon S3. The upload can take up to 3 minutes. Which feature should the solutions architect use?",
     vi: "Trước khi một instance trong Auto Scaling group bị terminate, công ty phải tải log ứng dụng của nó lên Amazon S3. Việc tải lên có thể mất tới 3 phút. Solutions architect nên dùng tính năng nào?",
     opts: [
@@ -1103,7 +1103,7 @@
     ],
   },
   {
-    id: "d2-58", d: 2, lvl: 2,
+    id: "d2-58", d: 2, lvl: 1,
     en: "A company is designing a highly available web tier on EC2. Which configurations should the solutions architect include? (Choose TWO.)",
     vi: "Một công ty thiết kế tầng web sẵn sàng cao trên EC2. Solutions architect nên đưa vào những cấu hình nào? (Chọn 2.)",
     opts: [
@@ -1124,7 +1124,7 @@
     ],
   },
   {
-    id: "d2-59", d: 2, lvl: 2,
+    id: "d2-59", d: 2, lvl: 1,
     en: "A Java application takes 8 minutes to start on a new EC2 instance, so scale-out events are too slow for sudden traffic increases. The company wants faster scale-out without paying for extra running instances all the time. Which Auto Scaling feature should the solutions architect use?",
     vi: "Một ứng dụng Java mất 8 phút để khởi động trên EC2 instance mới, nên scale out quá chậm khi traffic tăng đột ngột. Công ty muốn scale out nhanh hơn mà không phải trả tiền cho máy chạy thừa suốt ngày. Solutions architect nên dùng tính năng Auto Scaling nào?",
     opts: [
@@ -1143,7 +1143,7 @@
     ],
   },
   {
-    id: "d2-60", d: 2, lvl: 2,
+    id: "d2-60", d: 2, lvl: 1,
     en: "New instances in an Auto Scaling group are repeatedly terminated a few minutes after launch, before the application finishes starting. The group uses Elastic Load Balancing health checks. What should the solutions architect change?",
     vi: "Các instance mới trong Auto Scaling group liên tục bị terminate vài phút sau khi launch, trước khi ứng dụng khởi động xong. Nhóm dùng health check của Elastic Load Balancing. Solutions architect nên thay đổi gì?",
     opts: [
@@ -1162,7 +1162,7 @@
     ],
   },
   {
-    id: "d2-61", d: 2, lvl: 2,
+    id: "d2-61", d: 2, lvl: 1,
     en: "An Amazon RDS for PostgreSQL database supports an order application. A business intelligence tool runs heavy read-only queries during the day and slows down order processing. Reports can tolerate data that is a few seconds old. Which solution resolves this with the LEAST impact on the application?",
     vi: "Một database Amazon RDS for PostgreSQL phục vụ ứng dụng đặt hàng. Công cụ business intelligence chạy các truy vấn chỉ-đọc nặng vào ban ngày và làm chậm việc xử lý đơn. Báo cáo chấp nhận dữ liệu cũ vài giây. Giải pháp nào khắc phục với ít ảnh hưởng tới ứng dụng nhất?",
     opts: [
@@ -1181,7 +1181,7 @@
     ],
   },
   {
-    id: "d2-62", d: 2, lvl: 2,
+    id: "d2-62", d: 2, lvl: 1,
     en: "A news website serves images and videos from an Amazon S3 bucket to readers around the world. Readers far from the bucket's Region report slow page loads. Which solution improves performance with the LEAST operational effort?",
     vi: "Một trang tin phục vụ ảnh và video từ một bucket Amazon S3 cho độc giả khắp thế giới. Độc giả ở xa Region của bucket báo trang tải chậm. Giải pháp nào cải thiện hiệu năng với ít công vận hành nhất?",
     opts: [
@@ -1219,7 +1219,7 @@
     ],
   },
   {
-    id: "d2-64", d: 2, lvl: 2,
+    id: "d2-64", d: 2, lvl: 1,
     en: "A gaming application stores player profiles in Amazon DynamoDB. Reads are eventually consistent and make up 95% of traffic. The company needs microsecond read latency and wants minimal changes to the application code. What should the solutions architect add?",
     vi: "Một ứng dụng game lưu hồ sơ người chơi trong Amazon DynamoDB. Các lần đọc là eventually consistent và chiếm 95% lưu lượng. Công ty cần độ trễ đọc cỡ micro giây và muốn sửa code ứng dụng ít nhất. Solutions architect nên thêm gì?",
     opts: [
@@ -1259,7 +1259,7 @@
     ],
   },
   {
-    id: "d2-66", d: 2, lvl: 2,
+    id: "d2-66", d: 2, lvl: 1,
     en: "Hundreds of business partners upload files to a company every day by using SFTP clients. The company wants to stop managing its own SFTP servers, keep the partners' existing workflows, and store the files in Amazon S3. Which solution has the LEAST operational overhead?",
     vi: "Hàng trăm đối tác tải file lên cho một công ty mỗi ngày bằng SFTP client. Công ty muốn thôi quản lý máy chủ SFTP của mình, giữ nguyên quy trình hiện có của đối tác, và lưu file trong Amazon S3. Giải pháp nào ít công vận hành nhất?",
     opts: [
@@ -1278,7 +1278,7 @@
     ],
   },
   {
-    id: "d2-67", d: 2, lvl: 2,
+    id: "d2-67", d: 2, lvl: 1,
     en: "A call center stores recordings of customer calls in Amazon S3. The company wants to automatically produce text transcripts of the calls and then determine whether each customer's sentiment was positive or negative, without building machine learning models. Which combination of services should be used?",
     vi: "Một tổng đài lưu file ghi âm cuộc gọi khách hàng trong Amazon S3. Công ty muốn tự động tạo bản chép lời cuộc gọi rồi xác định cảm xúc của từng khách hàng là tích cực hay tiêu cực, mà không xây mô hình machine learning. Nên dùng tổ hợp dịch vụ nào?",
     opts: [
@@ -1335,7 +1335,7 @@
     ],
   },
   {
-    id: "d2-70", d: 2, lvl: 2,
+    id: "d2-70", d: 2, lvl: 1,
     en: "A company wants to add intelligent features to its applications by using managed AWS AI services. Which pairings of requirement and service are correct? (Choose TWO.)",
     vi: "Một công ty muốn thêm tính năng thông minh cho ứng dụng bằng các dịch vụ AI được quản lý của AWS. Những cặp yêu cầu – dịch vụ nào đúng? (Chọn 2.)",
     opts: [
@@ -1375,7 +1375,7 @@
     ],
   },
   {
-    id: "d2-72", d: 2, lvl: 2,
+    id: "d2-72", d: 2, lvl: 1,
     en: "A company runs a production Amazon RDS for MySQL DB instance in a single Availability Zone. The company needs the database to fail over automatically if the Availability Zone fails, without changing the application's connection string. Which solution meets these requirements?",
     vi: "Một công ty chạy Amazon RDS for MySQL DB instance production trong một Availability Zone. Công ty cần database tự failover nếu Availability Zone gặp sự cố, không đổi chuỗi kết nối của ứng dụng. Giải pháp nào đáp ứng?",
     opts: [
@@ -1413,7 +1413,7 @@
     ],
   },
   {
-    id: "d2-74", d: 2, lvl: 2,
+    id: "d2-74", d: 2, lvl: 1,
     en: "A company hosts its primary website behind an Application Load Balancer. If the website becomes unhealthy, users must automatically be directed to a static maintenance page hosted in an Amazon S3 bucket. Which solution should the solutions architect implement?",
     vi: "Một công ty đặt website chính phía sau Application Load Balancer. Nếu website không khoẻ, người dùng phải tự động được chuyển tới trang bảo trì tĩnh đặt trong bucket Amazon S3. Solutions architect nên triển khai giải pháp nào?",
     opts: [
@@ -1451,7 +1451,7 @@
     ],
   },
   {
-    id: "d2-76", d: 2, lvl: 2,
+    id: "d2-76", d: 2, lvl: 1,
     en: "A solutions architect reviews an architecture: one EC2 web server with an Elastic IP address, an Amazon RDS Single-AZ database, and user uploads stored on the web server's EBS volume. Which changes remove single points of failure? (Choose THREE.)",
     vi: "Một solutions architect rà soát kiến trúc: một EC2 web server có Elastic IP, một database Amazon RDS Single-AZ, và file người dùng tải lên lưu trên EBS volume của web server. Những thay đổi nào loại bỏ single point of failure? (Chọn 3.)",
     opts: [
@@ -1472,7 +1472,7 @@
     ],
   },
   {
-    id: "d2-77", d: 2, lvl: 2,
+    id: "d2-77", d: 2, lvl: 1,
     en: "A media company operates in several countries. Due to licensing rules, users in Germany must always be routed to the application stack in the Frankfurt Region, and users elsewhere to the stack in the N. Virginia Region. Which Route 53 routing policy should be used?",
     vi: "Một công ty truyền thông hoạt động ở nhiều nước. Do quy định bản quyền, người dùng ở Đức phải luôn được định tuyến tới hệ thống ở Region Frankfurt, người dùng nơi khác tới hệ thống ở Region N. Virginia. Nên dùng Route 53 routing policy nào?",
     opts: [
@@ -1529,7 +1529,7 @@
     ],
   },
   {
-    id: "d2-80", d: 2, lvl: 2,
+    id: "d2-80", d: 2, lvl: 1,
     en: "A company's domain example.com must point directly to an Application Load Balancer. The DNS is hosted in Amazon Route 53. Which record type should the solutions architect create for the zone apex?",
     vi: "Tên miền example.com của một công ty phải trỏ thẳng tới một Application Load Balancer. DNS đặt trên Amazon Route 53. Solutions architect nên tạo loại bản ghi nào cho zone apex?",
     opts: [
@@ -1548,7 +1548,7 @@
     ],
   },
   {
-    id: "d2-81", d: 2, lvl: 2,
+    id: "d2-81", d: 2, lvl: 1,
     en: "A company wants to understand the durability and availability characteristics of AWS storage. Which statements are correct? (Choose TWO.)",
     vi: "Một công ty muốn hiểu đặc tính độ bền và độ sẵn sàng của các dịch vụ lưu trữ AWS. Những phát biểu nào đúng? (Chọn 2.)",
     opts: [
@@ -1607,7 +1607,7 @@
     ],
   },
   {
-    id: "d2-84", d: 2, lvl: 2,
+    id: "d2-84", d: 2, lvl: 1,
     en: "A company replicates objects from an Amazon S3 bucket to a bucket in another Region for compliance. An auditor notices that objects uploaded before replication was configured are missing in the destination bucket. What should the solutions architect do?",
     vi: "Một công ty sao chép object từ một bucket Amazon S3 sang bucket ở Region khác để tuân thủ. Kiểm toán viên nhận thấy các object được tải lên trước khi cấu hình replication không có ở bucket đích. Solutions architect nên làm gì?",
     opts: [
@@ -1666,7 +1666,7 @@
     ],
   },
   {
-    id: "d2-87", d: 2, lvl: 2,
+    id: "d2-87", d: 2, lvl: 1,
     en: "Three EC2 instances form a quorum-based cluster for a critical application. The company wants to minimize the risk that a single hardware failure affects more than one of the instances. Which placement strategy should be used?",
     vi: "Ba EC2 instance tạo thành một cluster dựa trên quorum cho ứng dụng quan trọng. Công ty muốn giảm thiểu rủi ro một lỗi phần cứng ảnh hưởng tới hơn một instance. Nên dùng chiến lược placement nào?",
     opts: [
@@ -1704,7 +1704,7 @@
     ],
   },
   {
-    id: "d2-89", d: 2, lvl: 2,
+    id: "d2-89", d: 2, lvl: 1,
     en: "A company must define disaster recovery objectives for its order system. Management states that the business can lose at most 15 minutes of data and that the system must be running again within 2 hours of a disaster. How should the solutions architect express these requirements?",
     vi: "Một công ty phải xác định mục tiêu disaster recovery cho hệ thống đặt hàng. Ban lãnh đạo nói doanh nghiệp chỉ được mất tối đa 15 phút dữ liệu và hệ thống phải chạy lại trong vòng 2 giờ sau thảm hoạ. Solutions architect nên diễn đạt các yêu cầu này thế nào?",
     opts: [
@@ -1820,7 +1820,7 @@
     ],
   },
   {
-    id: "d2-95", d: 2, lvl: 2,
+    id: "d2-95", d: 2, lvl: 1,
     en: "A company runs physical and virtual servers on premises and wants to use AWS as its disaster recovery site. It needs continuous block-level replication of the servers, an RPO of seconds and an RTO of minutes, and wants to avoid paying for idle duplicate servers. Which service should be used?",
     vi: "Một công ty chạy máy chủ vật lý và máy ảo ở on-premises và muốn dùng AWS làm site disaster recovery. Công ty cần sao chép liên tục ở mức block cho các máy chủ, RPO tính bằng giây và RTO tính bằng phút, và muốn tránh trả tiền cho máy chủ dự phòng chạy không tải. Nên dùng dịch vụ nào?",
     opts: [
@@ -1839,7 +1839,7 @@
     ],
   },
   {
-    id: "d2-96", d: 2, lvl: 2,
+    id: "d2-96", d: 2, lvl: 1,
     en: "A company deploys application updates by logging in to running EC2 instances and changing files. Over time the instances have diverged, and rollbacks are difficult. Which approach should the solutions architect recommend?",
     vi: "Một công ty deploy bản cập nhật bằng cách đăng nhập vào các EC2 đang chạy và sửa file. Theo thời gian các instance khác nhau dần và rollback rất khó. Solutions architect nên đề xuất cách tiếp cận nào?",
     opts: [
@@ -1858,7 +1858,7 @@
     ],
   },
   {
-    id: "d2-97", d: 2, lvl: 2,
+    id: "d2-97", d: 2, lvl: 1,
     en: "A company must deploy the same baseline networking and security resources to 40 AWS accounts across three Regions and keep them consistent over time. Which solution requires the LEAST operational effort?",
     vi: "Một công ty phải triển khai cùng một bộ tài nguyên mạng và bảo mật nền cho 40 AWS account trên ba Region và giữ chúng nhất quán theo thời gian. Giải pháp nào ít công vận hành nhất?",
     opts: [
@@ -1877,7 +1877,7 @@
     ],
   },
   {
-    id: "d2-98", d: 2, lvl: 2,
+    id: "d2-98", d: 2, lvl: 1,
     en: "A client application calls an AWS service API at a high rate and sometimes receives throttling errors (HTTP 429). Which practices should the solutions architect recommend for the client? (Choose TWO.)",
     vi: "Một ứng dụng client gọi API của một dịch vụ AWS với tần suất cao và đôi khi nhận lỗi throttling (HTTP 429). Solutions architect nên khuyến nghị những thực hành nào cho client? (Chọn 2.)",
     opts: [
@@ -1898,7 +1898,7 @@
     ],
   },
   {
-    id: "d2-99", d: 2, lvl: 2,
+    id: "d2-99", d: 2, lvl: 1,
     en: "A request in a microservices application passes through Amazon API Gateway, several AWS Lambda functions and Amazon DynamoDB. Some requests are slow, and the team cannot tell which component causes the latency. Which service should the solutions architect use?",
     vi: "Một request trong ứng dụng microservices đi qua Amazon API Gateway, vài hàm AWS Lambda và Amazon DynamoDB. Một số request chậm và nhóm không biết thành phần nào gây ra độ trễ. Solutions architect nên dùng dịch vụ nào?",
     opts: [
@@ -1917,7 +1917,7 @@
     ],
   },
   {
-    id: "d2-100", d: 2, lvl: 2,
+    id: "d2-100", d: 2, lvl: 1,
     en: "A company wants its operations tooling to react automatically when AWS schedules maintenance for or reports an issue with specific EC2 instances in the company's account. Which solution should the solutions architect recommend?",
     vi: "Một công ty muốn bộ công cụ vận hành tự động phản ứng khi AWS lên lịch bảo trì hoặc báo sự cố đối với các EC2 instance cụ thể trong account của công ty. Solutions architect nên đề xuất giải pháp nào?",
     opts: [
@@ -1936,7 +1936,7 @@
     ],
   },
   {
-    id: "d2-101", d: 2, lvl: 2,
+    id: "d2-101", d: 2, lvl: 1,
     en: "An application on EC2 instances occasionally runs out of memory, but the default Amazon CloudWatch metrics show no problem. The operations team wants to alarm on memory and disk usage. What should the solutions architect do?",
     vi: "Một ứng dụng trên EC2 thỉnh thoảng hết bộ nhớ, nhưng các chỉ số Amazon CloudWatch mặc định không cho thấy vấn đề gì. Đội vận hành muốn đặt alarm theo mức dùng bộ nhớ và ổ đĩa. Solutions architect nên làm gì?",
     opts: [
@@ -1974,7 +1974,7 @@
     ],
   },
   {
-    id: "d2-103", d: 2, lvl: 2,
+    id: "d2-103", d: 2, lvl: 1,
     en: "An Amazon DynamoDB table holds critical order data. A faulty deployment wrote incorrect values to thousands of items over 20 minutes before it was stopped. The company needs to recover the data as it was just before the deployment. Which feature should have been enabled?",
     vi: "Một bảng Amazon DynamoDB chứa dữ liệu đơn hàng quan trọng. Một lần deploy lỗi đã ghi giá trị sai vào hàng nghìn item trong 20 phút trước khi bị dừng. Công ty cần khôi phục dữ liệu về đúng trạng thái ngay trước lần deploy. Lẽ ra phải bật tính năng nào?",
     opts: [
@@ -1993,7 +1993,7 @@
     ],
   },
   {
-    id: "d2-104", d: 2, lvl: 2,
+    id: "d2-104", d: 2, lvl: 1,
     en: "A company wants a highly available web application and needs to choose Amazon CloudWatch metrics that best indicate whether users are being served successfully through its Application Load Balancer. Which metrics should the solutions architect alarm on?",
     vi: "Một công ty muốn ứng dụng web sẵn sàng cao và cần chọn các chỉ số Amazon CloudWatch phản ánh tốt nhất việc người dùng có được phục vụ thành công qua Application Load Balancer hay không. Solutions architect nên đặt alarm trên chỉ số nào?",
     opts: [

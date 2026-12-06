@@ -2,7 +2,7 @@
  * Tự viết theo Exam Guide SAA-C03, KHÔNG sao chép đề thi thật hay Official Practice Question Set. */
 (window.CLF = window.CLF || {}).questions = (window.CLF.questions || []).concat([
 {
-    id: "d3-1", d: 3, lvl: 2,
+    id: "d3-1", d: 3, lvl: 1,
     en: "A media company runs a fleet of Linux EC2 instances in three Availability Zones behind an Application Load Balancer. All instances must read and write the same set of files through a POSIX file system, and the storage must grow automatically. Which storage solution meets these requirements with the LEAST operational overhead?",
     vi: "Một công ty truyền thông chạy fleet EC2 Linux ở ba AZ sau một Application Load Balancer. Mọi instance phải đọc và ghi cùng một bộ file qua file system POSIX, và dung lượng phải tự tăng. Giải pháp lưu trữ nào đáp ứng với ít công vận hành nhất?",
     opts: [
@@ -80,7 +80,7 @@
     ],
   },
   {
-    id: "d3-5", d: 3, lvl: 2,
+    id: "d3-5", d: 3, lvl: 1,
     en: "A company is designing storage for a new document archive. The amount of data is unknown and may grow from a few gigabytes to petabytes. Documents are written once and retrieved over HTTPS by a web application. The company does not want to provision capacity. Which solution should be used?",
     vi: "Một công ty thiết kế lưu trữ cho kho tài liệu mới. Lượng dữ liệu chưa biết, có thể tăng từ vài GB lên PB. Tài liệu ghi một lần và được ứng dụng web lấy qua HTTPS. Công ty không muốn cấp phát dung lượng trước. Nên dùng giải pháp nào?",
     opts: [
@@ -99,7 +99,7 @@
     ],
   },
   {
-    id: "d3-6", d: 3, lvl: 2,
+    id: "d3-6", d: 3, lvl: 1,
     en: "An application downloads 40 GB genomics files from Amazon S3 to EC2 instances in the same Region. Each download uses a single GET request and is slower than the instances' network capacity allows. Which change will reduce download time?",
     vi: "Một ứng dụng tải file gen 40 GB từ Amazon S3 về EC2 trong cùng Region. Mỗi lần tải dùng một request GET duy nhất và chậm hơn nhiều so với khả năng mạng của instance. Thay đổi nào giúp giảm thời gian tải?",
     opts: [
@@ -137,7 +137,7 @@
     ],
   },
   {
-    id: "d3-8", d: 3, lvl: 2,
+    id: "d3-8", d: 3, lvl: 1,
     en: "A financial trading platform runs an Oracle database on a Nitro-based EC2 instance. The database needs 120,000 sustained IOPS on a single volume with consistent sub-millisecond latency. Which Amazon EBS volume type meets these requirements?",
     vi: "Một nền tảng giao dịch tài chính chạy Oracle trên EC2 nền Nitro. Database cần 120.000 IOPS duy trì liên tục trên một volume với độ trễ dưới mili giây ổn định. Loại volume Amazon EBS nào đáp ứng?",
     opts: [
@@ -194,7 +194,7 @@
     ],
   },
   {
-    id: "d3-11", d: 3, lvl: 2,
+    id: "d3-11", d: 3, lvl: 1,
     en: "A clustered database application requires two EC2 instances in the same Availability Zone to attach the same block volume at the same time. The application manages concurrent writes itself. Which solution meets this requirement?",
     vi: "Một ứng dụng database dạng cluster yêu cầu hai EC2 trong cùng một AZ gắn đồng thời cùng một block volume. Ứng dụng tự quản lý việc ghi đồng thời. Giải pháp nào đáp ứng?",
     opts: [
@@ -234,7 +234,7 @@
     ],
   },
 {
-    id: "d3-13", d: 3, lvl: 2,
+    id: "d3-13", d: 3, lvl: 1,
     en: "A company is migrating a Windows-based application to AWS. The application servers need a shared file system that supports the SMB protocol, NTFS permissions, and authentication through the company's Microsoft Active Directory. The storage must remain available if an Availability Zone fails. Which solution meets these requirements?",
     vi: "Một công ty chuyển ứng dụng Windows lên AWS. Các application server cần file system dùng chung hỗ trợ SMB, quyền NTFS và xác thực qua Microsoft Active Directory của công ty. Lưu trữ phải còn hoạt động khi một AZ hỏng. Giải pháp nào đáp ứng?",
     opts: [
@@ -291,7 +291,7 @@
     ],
   },
   {
-    id: "d3-16", d: 3, lvl: 2,
+    id: "d3-16", d: 3, lvl: 1,
     en: "A company uses NetApp storage on premises. Linux application servers access the data over NFS, and Windows users access the same data over SMB. The company wants to move this storage to AWS with minimal changes to how clients access the data. Which service should the solutions architect recommend?",
     vi: "Một công ty dùng hệ thống lưu trữ NetApp tại chỗ. Application server Linux truy cập dữ liệu qua NFS, người dùng Windows truy cập cùng dữ liệu đó qua SMB. Công ty muốn đưa hệ thống lưu trữ này lên AWS với ít thay đổi nhất về cách client truy cập. Solutions architect nên đề xuất dịch vụ nào?",
     opts: [
@@ -310,7 +310,7 @@
     ],
   },
   {
-    id: "d3-17", d: 3, lvl: 2,
+    id: "d3-17", d: 3, lvl: 1,
     en: "A containerized application runs as Amazon ECS tasks on AWS Fargate in two Availability Zones. All tasks need to read and write shared configuration and user-uploaded files that must persist when tasks are replaced. Which storage solution should be used?",
     vi: "Một ứng dụng container chạy dạng ECS task trên AWS Fargate ở hai AZ. Mọi task cần đọc và ghi file cấu hình dùng chung và file người dùng upload; các file này phải còn khi task bị thay. Nên dùng giải pháp lưu trữ nào?",
     opts: [
@@ -329,7 +329,7 @@
     ],
   },
   {
-    id: "d3-18", d: 3, lvl: 2,
+    id: "d3-18", d: 3, lvl: 1,
     en: "A company's on-premises applications write files over NFS to a local file server that is running out of capacity. The company wants the files to be stored as objects in Amazon S3 so that analytics services can use them, while on-premises applications keep low-latency access to recently used files without code changes. Which solution meets these requirements?",
     vi: "Các ứng dụng on-premises của một công ty ghi file qua NFS vào file server tại chỗ sắp hết dung lượng. Công ty muốn file được lưu thành object trong Amazon S3 để dịch vụ phân tích dùng, còn ứng dụng tại chỗ vẫn truy cập nhanh các file mới dùng mà không sửa code. Giải pháp nào đáp ứng?",
     opts: [
@@ -348,7 +348,7 @@
     ],
   },
   {
-    id: "d3-19", d: 3, lvl: 2,
+    id: "d3-19", d: 3, lvl: 1,
     en: "A company's backup software writes to a physical tape library. The company wants to stop managing tapes and store backups in AWS for long-term retention, without changing the backup software or workflows. Which solution should a solutions architect recommend?",
     vi: "Phần mềm backup của một công ty ghi ra thư viện băng từ vật lý. Công ty muốn thôi quản lý băng từ và lưu backup dài hạn trên AWS mà không đổi phần mềm hay quy trình backup. Solutions architect nên đề xuất gì?",
     opts: [
@@ -386,7 +386,7 @@
     ],
   },
   {
-    id: "d3-21", d: 3, lvl: 2,
+    id: "d3-21", d: 3, lvl: 1,
     en: "A company runs a tightly coupled computational fluid dynamics workload that uses MPI on a group of Amazon EC2 instances. Performance depends on very low network latency between the nodes. Which configuration will provide the BEST performance?",
     vi: "Một công ty chạy workload động lực học chất lưu liên kết chặt, dùng MPI trên một nhóm EC2. Hiệu năng phụ thuộc vào độ trễ mạng rất thấp giữa các node. Cấu hình nào cho hiệu năng tốt nhất?",
     opts: [
@@ -405,7 +405,7 @@
     ],
   },
   {
-    id: "d3-22", d: 3, lvl: 2,
+    id: "d3-22", d: 3, lvl: 1,
     en: "An AWS Lambda function resizes images uploaded to Amazon S3. The function is CPU-bound, takes 12 seconds per image with 512 MB of memory, and uses only 200 MB of that memory. The company wants each image to be processed faster. What should a solutions architect do?",
     vi: "Một Lambda function resize ảnh được upload vào Amazon S3. Function nặng CPU, mất 12 giây mỗi ảnh với 512 MB memory và chỉ dùng 200 MB trong số đó. Công ty muốn mỗi ảnh được xử lý nhanh hơn. Solutions architect nên làm gì?",
     opts: [
@@ -424,7 +424,7 @@
     ],
   },
   {
-    id: "d3-23", d: 3, lvl: 2,
+    id: "d3-23", d: 3, lvl: 1,
     en: "A startup wants to run a containerized web API. The team has no Kubernetes experience and does not want to provision, patch, or scale any virtual machines. Which solution meets these requirements with the LEAST operational overhead?",
     vi: "Một startup muốn chạy web API dạng container. Đội không có kinh nghiệm Kubernetes và không muốn cấp phát, vá lỗi hay scale bất kỳ máy ảo nào. Giải pháp nào đáp ứng với ít công vận hành nhất?",
     opts: [
@@ -443,7 +443,7 @@
     ],
   },
   {
-    id: "d3-24", d: 3, lvl: 2,
+    id: "d3-24", d: 3, lvl: 1,
     en: "A genomics company must run thousands of containerized analysis jobs every night. Each job runs for 2 to 5 hours, the jobs are independent, and results are not needed until the morning. The company wants AWS to queue the jobs and provision the right amount of compute automatically. Which service should be used?",
     vi: "Một công ty gen phải chạy hàng nghìn job phân tích dạng container mỗi đêm. Mỗi job chạy 2–5 giờ, độc lập nhau, và sáng hôm sau mới cần kết quả. Công ty muốn AWS xếp hàng job và tự cấp phát đúng lượng compute. Nên dùng dịch vụ nào?",
     opts: [
@@ -462,7 +462,7 @@
     ],
   },
 {
-    id: "d3-25", d: 3, lvl: 2,
+    id: "d3-25", d: 3, lvl: 1,
     en: "A company is moving an on-premises Apache Spark and Hive data-processing platform to AWS. The data engineers want to keep their existing Spark code and control the framework versions. Which AWS service is the BEST fit?",
     vi: "Một công ty chuyển nền tảng xử lý dữ liệu Apache Spark và Hive từ on-premises lên AWS. Kỹ sư dữ liệu muốn giữ code Spark hiện có và kiểm soát phiên bản framework. Dịch vụ AWS nào phù hợp nhất?",
     opts: [
@@ -481,7 +481,7 @@
     ],
   },
   {
-    id: "d3-26", d: 3, lvl: 2,
+    id: "d3-26", d: 3, lvl: 1,
     en: "A public API is implemented with Amazon API Gateway and AWS Lambda functions written in Java. Traffic is steady during business hours, but users report slow responses for requests that hit newly created execution environments. Which solution reduces this latency?",
     vi: "Một API công khai dùng Amazon API Gateway và Lambda function viết bằng Java. Lưu lượng đều trong giờ làm việc, nhưng người dùng thấy phản hồi chậm với những request rơi vào execution environment mới tạo. Giải pháp nào giảm độ trễ này?",
     opts: [
@@ -540,7 +540,7 @@
     ],
   },
   {
-    id: "d3-29", d: 3, lvl: 2,
+    id: "d3-29", d: 3, lvl: 1,
     en: "A company already runs its microservices on Kubernetes in its own data center and uses Kubernetes-native tooling. It wants to move the workloads to AWS with minimal changes to manifests and tooling, and without operating the Kubernetes control plane. Which service should be used?",
     vi: "Một công ty đang chạy microservices trên Kubernetes tại data center riêng và dùng bộ công cụ thuần Kubernetes. Công ty muốn chuyển workload lên AWS với ít thay đổi manifest và công cụ nhất, và không phải vận hành control plane của Kubernetes. Nên dùng dịch vụ nào?",
     opts: [
@@ -578,7 +578,7 @@
     ],
   },
   {
-    id: "d3-31", d: 3, lvl: 2,
+    id: "d3-31", d: 3, lvl: 1,
     en: "A company is building an interactive application for users in a large city that has no AWS Region nearby. The application servers must respond with single-digit millisecond latency to those users, and the company wants to use the same EC2 and VPC APIs it already uses. Which solution meets these requirements?",
     vi: "Một công ty xây ứng dụng tương tác cho người dùng ở một thành phố lớn không có AWS Region gần đó. Application server phải phản hồi với độ trễ một chữ số mili giây cho những người dùng này, và công ty muốn dùng đúng API EC2 và VPC đang dùng. Giải pháp nào đáp ứng?",
     opts: [
@@ -597,7 +597,7 @@
     ],
   },
   {
-    id: "d3-32", d: 3, lvl: 2,
+    id: "d3-32", d: 3, lvl: 1,
     en: "A web application runs on an EC2 Auto Scaling group behind an Application Load Balancer. The company wants the group to add and remove instances automatically so that average CPU utilization stays near 50 percent, with the LEAST configuration effort. Which scaling policy should be used?",
     vi: "Một ứng dụng web chạy trên EC2 Auto Scaling group sau Application Load Balancer. Công ty muốn group tự thêm bớt instance để CPU trung bình giữ quanh 50%, với ít công cấu hình nhất. Nên dùng scaling policy nào?",
     opts: [
@@ -675,7 +675,7 @@
     ],
   },
   {
-    id: "d3-36", d: 3, lvl: 2,
+    id: "d3-36", d: 3, lvl: 1,
     en: "When a customer places an order, three independent systems (billing, warehouse, and analytics) must each receive the order event and process it at their own pace. A failure in one system must not affect the others. Which architecture meets these requirements?",
     vi: "Khi khách đặt hàng, ba hệ thống độc lập (thanh toán, kho, phân tích) đều phải nhận sự kiện đơn hàng và xử lý theo tốc độ riêng. Lỗi ở một hệ thống không được ảnh hưởng hệ thống khác. Kiến trúc nào đáp ứng?",
     opts: [
@@ -694,7 +694,7 @@
     ],
   },
 {
-    id: "d3-37", d: 3, lvl: 2,
+    id: "d3-37", d: 3, lvl: 1,
     en: "An internal reporting application has the same load pattern every week: traffic rises gradually each morning and falls each evening. Instances take several minutes to initialize, so reactive scaling is always slightly late. The company wants Amazon EC2 Auto Scaling to add capacity ahead of the expected load without maintaining a schedule by hand. Which feature should be used?",
     vi: "Một ứng dụng báo cáo nội bộ có mẫu tải giống nhau mỗi tuần: tăng dần buổi sáng, giảm buổi tối. Instance mất vài phút khởi tạo nên reactive scaling luôn hơi trễ. Công ty muốn EC2 Auto Scaling thêm capacity trước khi tải đến mà không phải tự duy trì lịch. Nên dùng tính năng nào?",
     opts: [
@@ -713,7 +713,7 @@
     ],
   },
   {
-    id: "d3-38", d: 3, lvl: 2,
+    id: "d3-38", d: 3, lvl: 1,
     en: "A company's application consists of an EC2 Auto Scaling group, an Amazon ECS service, a DynamoDB table, and Aurora Replicas. The operations team wants one place to discover these scalable resources and configure scaling for all of them. Which AWS service provides this?",
     vi: "Ứng dụng của một công ty gồm EC2 Auto Scaling group, một ECS service, một bảng DynamoDB và các Aurora Replica. Đội vận hành muốn một nơi duy nhất để tìm các tài nguyên scale được này và cấu hình scaling cho tất cả. Dịch vụ AWS nào cung cấp điều đó?",
     opts: [
@@ -772,7 +772,7 @@
     ],
   },
   {
-    id: "d3-41", d: 3, lvl: 2,
+    id: "d3-41", d: 3, lvl: 1,
     en: "A web tier in an Auto Scaling group behind an Application Load Balancer serves mostly I/O-bound requests. CPU utilization barely changes under load, so CPU-based scaling does not add instances even when response times degrade. Which metric should the target tracking policy use instead?",
     vi: "Web tier trong Auto Scaling group sau Application Load Balancer phục vụ chủ yếu request nặng I/O. CPU gần như không đổi khi tải tăng, nên scaling theo CPU không thêm instance dù thời gian phản hồi xấu đi. Target tracking policy nên dùng metric nào thay thế?",
     opts: [
@@ -810,7 +810,7 @@
     ],
   },
   {
-    id: "d3-43", d: 3, lvl: 2,
+    id: "d3-43", d: 3, lvl: 1,
     en: "A serverless application uses hundreds of concurrent AWS Lambda functions that each open a connection to an Amazon RDS for PostgreSQL DB instance. During traffic spikes the database reports too many connections and requests fail. Which solution resolves this with the LEAST operational overhead?",
     vi: "Một ứng dụng serverless dùng hàng trăm Lambda function chạy đồng thời, mỗi function mở một kết nối tới Amazon RDS for PostgreSQL. Khi lưu lượng tăng vọt, database báo quá nhiều kết nối và request lỗi. Giải pháp nào xử lý với ít công vận hành nhất?",
     opts: [
@@ -829,7 +829,7 @@
     ],
   },
   {
-    id: "d3-44", d: 3, lvl: 2,
+    id: "d3-44", d: 3, lvl: 1,
     en: "A company's application on Amazon Aurora MySQL has one writer and four Aurora Replicas. The application currently sends every query to the cluster endpoint, and the writer is overloaded while the replicas are idle. What should a solutions architect do to distribute read traffic?",
     vi: "Ứng dụng của một công ty trên Amazon Aurora MySQL có một writer và bốn Aurora Replica. Ứng dụng đang gửi mọi truy vấn tới cluster endpoint, writer quá tải trong khi replica nhàn rỗi. Solutions architect nên làm gì để phân tán lưu lượng đọc?",
     opts: [
@@ -869,7 +869,7 @@
     ],
   },
   {
-    id: "d3-46", d: 3, lvl: 2,
+    id: "d3-46", d: 3, lvl: 1,
     en: "A company is launching a new application with a relational data model. Usage will be intermittent and unpredictable: idle for hours, then sudden bursts of activity. The company wants the database capacity to adjust automatically and to pay as little as possible while idle. Which database option is the BEST fit?",
     vi: "Một công ty ra mắt ứng dụng mới có mô hình dữ liệu quan hệ. Mức dùng ngắt quãng, khó đoán: nhàn rỗi hàng giờ rồi bùng lên đột ngột. Công ty muốn capacity database tự điều chỉnh và trả ít nhất có thể khi nhàn rỗi. Lựa chọn database nào phù hợp nhất?",
     opts: [
@@ -945,7 +945,7 @@
     ],
   },
   {
-    id: "d3-50", d: 3, lvl: 2,
+    id: "d3-50", d: 3, lvl: 1,
     en: "A company's read-heavy application uses Amazon Aurora. Read traffic varies widely during the day, and the company wants the number of Aurora Replicas to follow demand automatically. Which solution should be used?",
     vi: "Ứng dụng đọc nhiều của một công ty dùng Amazon Aurora. Lưu lượng đọc dao động mạnh trong ngày, và công ty muốn số Aurora Replica tự bám theo nhu cầu. Nên dùng giải pháp nào?",
     opts: [
@@ -985,7 +985,7 @@
     ],
   },
   {
-    id: "d3-52", d: 3, lvl: 2,
+    id: "d3-52", d: 3, lvl: 1,
     en: "A company is moving a self-managed MySQL database to Amazon RDS for MySQL. The data volume grows unpredictably, and the team has twice run out of disk space on premises. The company wants to avoid storage-full outages without over-provisioning. What should a solutions architect configure?",
     vi: "Một công ty chuyển MySQL tự quản lý sang Amazon RDS for MySQL. Dữ liệu tăng khó đoán, và đội đã hai lần hết dung lượng đĩa ở on-premises. Công ty muốn tránh sự cố đầy đĩa mà không cấp dư. Solutions architect nên cấu hình gì?",
     opts: [
@@ -1004,7 +1004,7 @@
     ],
   },
   {
-    id: "d3-53", d: 3, lvl: 2,
+    id: "d3-53", d: 3, lvl: 1,
     en: "A mobile game stores player profiles as key-value items. Traffic is unpredictable and can jump from a few hundred to hundreds of thousands of requests per second after a marketing event. The company needs single-digit millisecond latency and does not want to manage capacity. Which database solution should be used?",
     vi: "Một game di động lưu hồ sơ người chơi dạng key-value. Lưu lượng khó đoán, có thể nhảy từ vài trăm lên hàng trăm nghìn request mỗi giây sau một sự kiện marketing. Công ty cần độ trễ một chữ số mili giây và không muốn quản lý capacity. Nên dùng giải pháp database nào?",
     opts: [
@@ -1023,7 +1023,7 @@
     ],
   },
   {
-    id: "d3-54", d: 3, lvl: 2,
+    id: "d3-54", d: 3, lvl: 1,
     en: "An application reads product details from an Amazon DynamoDB table. The same popular items are read millions of times per hour, and the company wants to reduce read latency from milliseconds to microseconds with minimal changes to the application code. Eventually consistent reads are acceptable. Which solution should be used?",
     vi: "Một ứng dụng đọc chi tiết sản phẩm từ bảng Amazon DynamoDB. Các item phổ biến được đọc hàng triệu lần mỗi giờ, và công ty muốn giảm độ trễ đọc từ mili giây xuống micro giây với ít thay đổi code nhất. Chấp nhận đọc eventually consistent. Nên dùng giải pháp nào?",
     opts: [
@@ -1061,7 +1061,7 @@
     ],
   },
   {
-    id: "d3-56", d: 3, lvl: 2,
+    id: "d3-56", d: 3, lvl: 1,
     en: "A gaming company needs a real-time leaderboard that ranks millions of players by score. It also needs the cache to replicate across Availability Zones and fail over automatically. Which solution meets these requirements?",
     vi: "Một công ty game cần bảng xếp hạng thời gian thực, xếp hàng triệu người chơi theo điểm. Cache cũng phải nhân bản qua các AZ và tự failover. Giải pháp nào đáp ứng?",
     opts: [
@@ -1101,7 +1101,7 @@
     ],
   },
   {
-    id: "d3-58", d: 3, lvl: 2,
+    id: "d3-58", d: 3, lvl: 1,
     en: "A company runs a self-managed MongoDB cluster on EC2 and wants to move to a managed service. The application must keep using its existing MongoDB drivers and queries with minimal code changes. Which AWS database service should be used?",
     vi: "Một công ty chạy cụm MongoDB tự quản lý trên EC2 và muốn chuyển sang dịch vụ được quản lý. Ứng dụng phải tiếp tục dùng driver và truy vấn MongoDB hiện có với ít thay đổi code nhất. Nên dùng dịch vụ database AWS nào?",
     opts: [
@@ -1120,7 +1120,7 @@
     ],
   },
   {
-    id: "d3-59", d: 3, lvl: 2,
+    id: "d3-59", d: 3, lvl: 1,
     en: "A social network wants to recommend friends by traversing relationships such as friend-of-a-friend several levels deep across billions of connections. Queries on the current relational database require many self-joins and are very slow. Which database service is the BEST fit?",
     vi: "Một mạng xã hội muốn gợi ý bạn bè bằng cách duyệt các quan hệ kiểu bạn của bạn sâu nhiều tầng trên hàng tỷ kết nối. Truy vấn trên database quan hệ hiện tại cần nhiều self-join và rất chậm. Dịch vụ database nào phù hợp nhất?",
     opts: [
@@ -1139,7 +1139,7 @@
     ],
   },
   {
-    id: "d3-60", d: 3, lvl: 2,
+    id: "d3-60", d: 3, lvl: 1,
     en: "A company's analysts run complex aggregation queries over several years of sales data (tens of terabytes) directly on the production Amazon RDS for MySQL instance, which slows down the order application. The analysts use standard BI tools and SQL. Which solution should a solutions architect recommend?",
     vi: "Các nhà phân tích của một công ty chạy truy vấn tổng hợp phức tạp trên dữ liệu bán hàng nhiều năm (hàng chục TB) ngay trên Amazon RDS for MySQL production, làm chậm ứng dụng đặt hàng. Họ dùng công cụ BI và SQL chuẩn. Solutions architect nên đề xuất giải pháp nào?",
     opts: [
@@ -1179,7 +1179,7 @@
     ],
   },
   {
-    id: "d3-62", d: 3, lvl: 2,
+    id: "d3-62", d: 3, lvl: 1,
     en: "A company's application serves users in North America, Europe, and Asia. Users in every Region must be able to read and write their shopping carts with low latency, and the application must keep working if one Region becomes unavailable. The data is key-value. Which solution meets these requirements?",
     vi: "Ứng dụng của một công ty phục vụ người dùng ở Bắc Mỹ, châu Âu và châu Á. Người dùng ở mọi Region phải đọc và ghi giỏ hàng với độ trễ thấp, và ứng dụng phải chạy tiếp khi một Region không khả dụng. Dữ liệu dạng key-value. Giải pháp nào đáp ứng?",
     opts: [
@@ -1198,7 +1198,7 @@
     ],
   },
   {
-    id: "d3-63", d: 3, lvl: 2,
+    id: "d3-63", d: 3, lvl: 1,
     en: "A company runs several microservices as containers. Requests to /orders/* must go to the orders service, and requests to /catalog/* must go to the catalog service, all under one domain name over HTTPS. Which load balancing solution meets these requirements?",
     vi: "Một công ty chạy nhiều microservice dạng container. Request tới /orders/* phải vào orders service, request tới /catalog/* phải vào catalog service, tất cả dưới một tên miền qua HTTPS. Giải pháp cân bằng tải nào đáp ứng?",
     opts: [
@@ -1236,7 +1236,7 @@
     ],
   },
   {
-    id: "d3-65", d: 3, lvl: 2,
+    id: "d3-65", d: 3, lvl: 1,
     en: "A company hosts a website with images, style sheets, and videos in an Amazon S3 bucket in eu-west-1. Users in Asia and South America report slow page loads. The company wants to improve performance for users worldwide with the LEAST operational effort. What should it do?",
     vi: "Một công ty đặt website gồm ảnh, style sheet và video trong bucket Amazon S3 ở eu-west-1. Người dùng ở châu Á và Nam Mỹ báo trang tải chậm. Công ty muốn cải thiện hiệu năng cho người dùng toàn cầu với ít công vận hành nhất. Nên làm gì?",
     opts: [
@@ -1274,7 +1274,7 @@
     ],
   },
   {
-    id: "d3-67", d: 3, lvl: 2,
+    id: "d3-67", d: 3, lvl: 1,
     en: "A company deploys the same web application in us-west-2, eu-central-1, and ap-southeast-1, each behind an Application Load Balancer. The company wants each user to be directed to the Region that gives the fastest response. Which Amazon Route 53 routing policy should be used?",
     vi: "Một công ty triển khai cùng ứng dụng web ở us-west-2, eu-central-1 và ap-southeast-1, mỗi nơi sau một Application Load Balancer. Công ty muốn mỗi người dùng được đưa tới Region cho phản hồi nhanh nhất. Nên dùng routing policy nào của Amazon Route 53?",
     opts: [
@@ -1333,7 +1333,7 @@
     ],
   },
   {
-    id: "d3-70", d: 3, lvl: 2,
+    id: "d3-70", d: 3, lvl: 1,
     en: "A company must inspect all traffic entering and leaving its VPCs with a fleet of third-party virtual firewall appliances. The solution must scale the appliances horizontally and send traffic through them transparently. Which AWS service should be used?",
     vi: "Một công ty phải kiểm tra mọi lưu lượng vào và ra các VPC bằng một fleet thiết bị tường lửa ảo của bên thứ ba. Giải pháp phải scale ngang các thiết bị và đưa lưu lượng qua chúng một cách trong suốt. Nên dùng dịch vụ AWS nào?",
     opts: [
@@ -1352,7 +1352,7 @@
     ],
   },
   {
-    id: "d3-71", d: 3, lvl: 2,
+    id: "d3-71", d: 3, lvl: 1,
     en: "A Network Load Balancer distributes traffic to targets in two Availability Zones. Zone A has eight targets and zone B has two. Monitoring shows that each target in zone B receives about four times as many connections as each target in zone A. Which change will distribute connections evenly across all targets?",
     vi: "Một Network Load Balancer phân phối lưu lượng tới target ở hai AZ. AZ A có tám target, AZ B có hai. Giám sát cho thấy mỗi target ở AZ B nhận số kết nối gấp khoảng bốn lần mỗi target ở AZ A. Thay đổi nào giúp chia đều kết nối cho mọi target?",
     opts: [
@@ -1390,7 +1390,7 @@
     ],
   },
 {
-    id: "d3-73", d: 3, lvl: 2,
+    id: "d3-73", d: 3, lvl: 1,
     en: "A company replicates 5 TB of data from its data center to AWS every night. Transfers over the existing internet-based VPN are slow and their duration varies widely. The company needs consistent, high-throughput connectivity. Which solution should a solutions architect recommend?",
     vi: "Một công ty nhân bản 5 TB dữ liệu từ data center lên AWS mỗi đêm. Truyền qua VPN trên internet hiện tại chậm và thời gian chạy dao động mạnh. Công ty cần kết nối ổn định, thông lượng cao. Solutions architect nên đề xuất gì?",
     opts: [
@@ -1409,7 +1409,7 @@
     ],
   },
   {
-    id: "d3-74", d: 3, lvl: 2,
+    id: "d3-74", d: 3, lvl: 1,
     en: "A company must connect a new branch office to its VPC within two days. Traffic must be encrypted, the data volume is small, and cost should be low. Which connectivity option is MOST appropriate?",
     vi: "Một công ty phải nối văn phòng chi nhánh mới với VPC trong vòng hai ngày. Lưu lượng phải được mã hóa, lượng dữ liệu nhỏ và chi phí cần thấp. Lựa chọn kết nối nào phù hợp nhất?",
     opts: [
@@ -1447,7 +1447,7 @@
     ],
   },
   {
-    id: "d3-76", d: 3, lvl: 2,
+    id: "d3-76", d: 3, lvl: 1,
     en: "A company has 40 VPCs across several accounts and expects to add many more. Every VPC must communicate with the others and with the on-premises network over one hybrid connection. The network team wants centralized routing that scales without managing a mesh of connections. Which solution should be used?",
     vi: "Một công ty có 40 VPC ở nhiều account và dự kiến thêm nhiều nữa. Mọi VPC phải liên lạc với nhau và với mạng on-premises qua một kết nối hybrid. Đội mạng muốn định tuyến tập trung, mở rộng được mà không quản lý lưới kết nối. Nên dùng giải pháp nào?",
     opts: [
@@ -1506,7 +1506,7 @@
     ],
   },
   {
-    id: "d3-79", d: 3, lvl: 2,
+    id: "d3-79", d: 3, lvl: 1,
     en: "A company's employees work from home and need secure access to internal applications that run in private subnets of a VPC. The company wants a managed solution that scales with the number of users and works with standard VPN client software. Which service should be used?",
     vi: "Nhân viên một công ty làm việc tại nhà và cần truy cập an toàn vào các ứng dụng nội bộ chạy trong private subnet của VPC. Công ty muốn giải pháp được quản lý, scale theo số người dùng và dùng được với phần mềm VPN client chuẩn. Nên dùng dịch vụ nào?",
     opts: [
@@ -1603,7 +1603,7 @@
     ],
   },
   {
-    id: "d3-84", d: 3, lvl: 2,
+    id: "d3-84", d: 3, lvl: 1,
     en: "Dozens of business partners send daily data files to a company over SFTP. The company wants to retire its SFTP servers and store incoming files directly in Amazon S3, without requiring partners to change their SFTP clients, credentials, or the server hostname. Which solution should be used?",
     vi: "Hàng chục đối tác gửi file dữ liệu hằng ngày cho một công ty qua SFTP. Công ty muốn bỏ các SFTP server và lưu file đến thẳng vào Amazon S3, mà đối tác không phải đổi SFTP client, thông tin đăng nhập hay hostname của server. Nên dùng giải pháp nào?",
     opts: [
@@ -1641,7 +1641,7 @@
     ],
   },
   {
-    id: "d3-86", d: 3, lvl: 2,
+    id: "d3-86", d: 3, lvl: 1,
     en: "A company wants to capture clickstream events from its website and store them in Amazon S3 for later analysis. Data may arrive in S3 a minute or two after it is generated. The company does not want to manage servers, shards, or consumer applications. Which solution meets these requirements?",
     vi: "Một công ty muốn thu sự kiện clickstream từ website và lưu vào Amazon S3 để phân tích sau. Dữ liệu có thể tới S3 chậm một hai phút sau khi sinh ra. Công ty không muốn quản lý server, shard hay ứng dụng consumer. Giải pháp nào đáp ứng?",
     opts: [
@@ -1719,7 +1719,7 @@
     ],
   },
   {
-    id: "d3-90", d: 3, lvl: 2,
+    id: "d3-90", d: 3, lvl: 1,
     en: "A company is building a data lake on Amazon S3 that is queried through Amazon Athena and Amazon Redshift Spectrum. Analysts in different departments must see only specific columns and rows of shared tables. The company wants to manage these permissions centrally instead of maintaining many S3 bucket policies. Which service should be used?",
     vi: "Một công ty xây data lake trên Amazon S3, truy vấn qua Amazon Athena và Amazon Redshift Spectrum. Nhà phân tích ở các phòng ban khác nhau chỉ được thấy một số cột và hàng nhất định của các bảng dùng chung. Công ty muốn quản lý quyền này tập trung thay vì duy trì nhiều bucket policy. Nên dùng dịch vụ nào?",
     opts: [
@@ -1738,7 +1738,7 @@
     ],
   },
   {
-    id: "d3-91", d: 3, lvl: 2,
+    id: "d3-91", d: 3, lvl: 1,
     en: "Business users at a retail company need interactive dashboards on sales data that is stored in Amazon Redshift and Amazon S3. The company wants a serverless service with fast, in-memory performance and no servers to manage. Which service should a solutions architect recommend?",
     vi: "Người dùng nghiệp vụ ở một công ty bán lẻ cần dashboard tương tác trên dữ liệu bán hàng lưu trong Amazon Redshift và Amazon S3. Công ty muốn dịch vụ serverless, hiệu năng in-memory nhanh và không có server phải quản lý. Solutions architect nên đề xuất dịch vụ nào?",
     opts: [
@@ -1757,7 +1757,7 @@
     ],
   },
   {
-    id: "d3-92", d: 3, lvl: 2,
+    id: "d3-92", d: 3, lvl: 1,
     en: "A company runs Apache Kafka on premises. Producer and consumer applications use the Kafka APIs extensively. The company wants to move the streaming platform to AWS with minimal application changes and without managing brokers. Which service should be used?",
     vi: "Một công ty chạy Apache Kafka tại chỗ. Ứng dụng producer và consumer dùng Kafka API rất nhiều. Công ty muốn chuyển nền tảng streaming lên AWS với ít thay đổi ứng dụng nhất và không phải quản lý broker. Nên dùng dịch vụ nào?",
     opts: [
@@ -1797,7 +1797,7 @@
     ],
   },
   {
-    id: "d3-94", d: 3, lvl: 2,
+    id: "d3-94", d: 3, lvl: 1,
     en: "A data team adds new datasets to an Amazon S3 data lake every week in different formats. Analysts want the tables and their schemas to become available in Amazon Athena automatically, without manually writing table definitions. Which solution should be used?",
     vi: "Một đội dữ liệu thêm bộ dữ liệu mới vào data lake Amazon S3 mỗi tuần với các định dạng khác nhau. Nhà phân tích muốn bảng và schema tự có trong Amazon Athena mà không phải viết định nghĩa bảng bằng tay. Nên dùng giải pháp nào?",
     opts: [
@@ -1835,7 +1835,7 @@
     ],
   },
   {
-    id: "d3-96", d: 3, lvl: 2,
+    id: "d3-96", d: 3, lvl: 1,
     en: "A company streams application logs through Amazon Kinesis Data Streams. The operations team needs a continuously updated count of error events per service over one-minute windows, computed from the stream, and wants to use a managed open-source stream-processing framework. Which service should be used?",
     vi: "Một công ty stream log ứng dụng qua Amazon Kinesis Data Streams. Đội vận hành cần số lượng sự kiện lỗi theo từng service trong cửa sổ một phút, cập nhật liên tục, tính từ stream, và muốn dùng framework xử lý stream mã nguồn mở được quản lý. Nên dùng dịch vụ nào?",
     opts: [
