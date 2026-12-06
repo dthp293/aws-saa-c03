@@ -2660,6 +2660,17 @@
    "checks": 1
   },
   {
+   "id": "F2-950",
+   "where": "lesson 2-6",
+   "claim": "Với ALB, cross-zone luôn bật ở mức load balancer nhưng có thể tắt ở mức target group.",
+   "result": "confirmed",
+   "quote": "At the target group level, cross-zone load balancing can be disabled.",
+   "sources": [
+    "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html"
+   ],
+   "checks": 1
+  },
+  {
    "id": "F3-001",
    "where": "quick 3/0",
    "claim": "Domain 3 (Design High-Performing Architectures) chiếm 24% số câu tính điểm.",

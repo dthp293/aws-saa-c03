@@ -720,7 +720,7 @@
 `,
     summary: [
       "ALB (tầng 7) định tuyến theo nội dung HTTP, target gồm cả Lambda; NLB (tầng 4) cho TCP/UDP, hiệu năng cực cao, IP tĩnh; GWLB (tầng 3) cho thiết bị ảo bảo mật.",
-      "Load balancer chỉ gửi traffic tới target vượt health check; ALB cần ít nhất 2 AZ; cross-zone luôn bật với ALB, mặc định tắt với NLB/GWLB.",
+      "Load balancer chỉ gửi traffic tới target vượt health check; ALB cần ít nhất 2 AZ; cross-zone luôn bật ở mức load balancer với ALB (có thể tắt ở mức target group), mặc định tắt với NLB/GWLB.",
       "Deregistration delay (mặc định 300 giây) cho request dang dở hoàn tất khi gỡ target.",
       "ASG dùng launch template, giữ desired trong [min, max], trải nhiều AZ; bật ELB health check để thay máy có ứng dụng treo.",
       "Target tracking là lựa chọn mặc định; scheduled cho lịch biết trước; predictive cho chu kỳ lặp lại; step khi cần phản ứng theo bậc.",
