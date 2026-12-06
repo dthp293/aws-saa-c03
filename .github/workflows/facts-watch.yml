@@ -1,0 +1,74 @@
+name: Facts watch
+
+# Weekly: re-open the official AWS pages behind tests/facts.json and check that the quoted text and watch terms are
+# still there. When something changed, open (or update) one issue labelled "facts-watch"; when everything is back to
+# normal, close it.
+on:
+  schedule:
+    - cron: '0 1 * * 1'   # Mondays 01:00 UTC (10:00 in Japan, 08:00 in Vietnam)
+  workflow_dispatch:
+
+# Least privilege: the workflow token can only read by default; each job below adds just what it needs.
+permissions:
+  contents: read
+
+concurrency:
+  group: facts-watch
+  cancel-in-progress: false
+
+jobs:
+  # GitHub disables scheduled workflows after 60 days without repository activity. Enabling the workflow again through
+  # the API (a no-op while it is enabled) restarts that countdown, without pushing commits to main. If the workflow
+  # ever does get disabled, no run starts, so it must be enabled by hand in the Actions tab. Its own job, so that the
+  # job fetching web pages never holds a token that can change workflows.
+  keepalive:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/facts-watch.yml/enable"
+
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      # Actions are pinned by commit SHA; Dependabot updates the SHA and the "# vX.Y.Z" comment together (keep that exact form).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false   # the token is not left in .git/config while the script fetches web pages
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Check source pages, quotes and watch terms
+        id: watch
+        run: |
+          set +e
+          node scripts/facts-watch.js --report report.md
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the facts-watch issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          STATUS: ${{ steps.watch.outputs.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create facts-watch --color FBCA04 --description "AWS source pages changed; re-check content" 2>/dev/null || true
+          issue=$(gh issue list --label facts-watch --state open --json number --jq '.[0].number')
+          if [ "$STATUS" != "0" ]; then
+            { echo "The weekly check of the AWS pages behind \`tests/facts.json\` found changes ([run]($RUN_URL))."; echo; cat report.md 2>/dev/null || echo "The check script wrote no report; see the run log."; } > body.md
+            # GitHub rejects issue bodies over 65,536 characters (e.g. when AWS serves an error page and every quote is missing)
+            node -e 'const fs=require("fs"),b=fs.readFileSync("body.md","utf8"),max=60000; if(b.length>max) fs.writeFileSync("body.md",b.slice(0,max)+"\n\n… The report was cut to fit in an issue; see the full list in the run log: "+process.env.RUN_URL+"\n")'
+            if [ -n "$issue" ]; then gh issue edit "$issue" --body-file body.md
+            else gh issue create --title "Facts watch: AWS source pages changed" --label facts-watch --body-file body.md; fi
+          elif [ -n "$issue" ]; then
+            gh issue close "$issue" --comment "All source pages, quotes and watch terms were found again ([run]($RUN_URL))."
+          fi

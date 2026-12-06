@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+# Local notes next to content files (not published)
+content/**/*.md
+
+# Local Claude Code files (worktrees, settings)
+.claude/
+.parts/

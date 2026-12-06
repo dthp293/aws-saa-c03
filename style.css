@@ -1,0 +1,227 @@
+:root {
+  color-scheme: light dark;   /* native controls (checkboxes, date picker, scrollbars) follow the theme */
+  --bg: #f6f7f9; --card: #ffffff; --text: #1c2430; --muted: #5d6b7c; --line: #e2e6ec;
+  --accent: #ff9900; --accent-ink: #232f3e; --brand: #232f3e;
+  --ok: #1d8348; --ok-bg: #e6f4ea; --bad: #c0392b; --bad-bg: #fdecea;
+  --kw: #fff1d6; --kw-line: #f0a500; --sel: #e8f0fe; --sel-line: #3b6fd8;
+  --tab-on: #232f3e; --tab-on-ink: #ffffff;
+  --warn: #8a5d00;   /* text: 5.8:1 on white (the old #c98a00 was 2.9:1) */
+  --on-fill: #ffffff;   /* text on a filled ok/selection badge */
+  --tag-ink: #4a5666;   /* .tag text on --line: ≥ 4.5:1 (--muted was 4.3:1) */
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161c; --card: #1b2129; --text: #e6e9ee; --muted: #9aa6b5; --line: #2c3440;
+    --brand: #0f141a; --ok: #58c785; --ok-bg: #143322; --bad: #f08074; --bad-bg: #3a1a17;
+    --kw: #3a2f17; --kw-line: #e0a030; --sel: #1d2b45; --sel-line: #6d9bff;
+    --tab-on: #ff9900; --tab-on-ink: #232f3e;
+    --warn: #e0a030;
+    --on-fill: #0f141a;   /* the dark theme's ok/selection colours are light, so dark text */
+    --tag-ink: #9aa6b5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: inherit; }
+.top { background: var(--brand); color: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: max(10px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left)); position: sticky; top: 0; z-index: 5; }
+.brand { font-weight: 700; text-decoration: none; font-size: 18px; }
+.brand span { color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { text-decoration: none; padding: 4px 10px; border-radius: 6px; font-size: 14px; opacity: .85; }
+nav a.on, nav a:hover { background: rgba(255,255,255,.12); opacity: 1; }
+.badge { background: var(--accent); color: var(--accent-ink); border-radius: 10px; padding: 0 7px; font-size: 12px; }
+.badge:empty { display: none; }
+main { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+h1 { font-size: 24px; margin: 4px 0 16px; }
+h2 { font-size: 19px; margin: 24px 0 10px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.stat { text-align: center; }
+.stat b { display: block; font-size: 28px; }
+.btn { border: 1px solid var(--line); background: var(--card); color: var(--text); padding: 9px 16px; border-radius: 8px; font: inherit; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.dom { display: flex; flex-direction: column; gap: 6px; }
+.dom h3 { margin: 0; font-size: 16px; }
+.tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 10px; background: var(--line); color: var(--tag-ink); }
+
+/* Question */
+.qmeta { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); margin-bottom: 8px; flex-wrap: wrap; }
+.qtext { font-size: 18px; font-weight: 500; }
+.vi { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
+.vi::before { content: "🇻🇳 "; }
+.opts { list-style: none; padding: 0; margin: 16px 0; display: flex; flex-direction: column; gap: 8px; }
+.opt { border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 14px; cursor: pointer; display: flex; gap: 10px; }
+.opt:hover { border-color: var(--muted); }
+.opt .mark { flex: 0 0 22px; height: 22px; border: 1.5px solid var(--muted); border-radius: 50%; margin-top: 2px; display: grid; place-items: center; font-size: 13px; }
+.multi .opt .mark { border-radius: 5px; }
+.opt.sel { border-color: var(--sel-line); background: var(--sel); }
+.opt.sel .mark { background: var(--sel-line); border-color: var(--sel-line); color: var(--on-fill); }
+.done .opt { cursor: default; }
+.opt.right { border-color: var(--ok); background: var(--ok-bg); }
+.opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+.opt .why { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.result { border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+.result.ok { background: var(--ok-bg); }
+.result.no { background: var(--bad-bg); }
+/* Keyboard / screen readers: options and reading-drill words are focusable; headings and results only get focus from
+   script (after a page change or a redraw), so they show no focus ring. */
+.opt:focus-visible, .tok:focus-visible { outline: 2px solid var(--sel-line); outline-offset: 2px; }
+[tabindex="-1"]:focus { outline: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.kw { background: var(--kw); border-bottom: 2px solid var(--kw-line); border-radius: 3px; padding: 0 2px; cursor: help; }
+#tip { position: fixed; z-index: 20; max-width: 280px; background: var(--brand); color: #fff; padding: 8px 12px; border-radius: 8px; font-size: 14px; box-shadow: 0 4px 16px rgba(0,0,0,.25); pointer-events: none; }
+#tip small { display: block; color: #ffd28a; margin-top: 2px; }
+
+/* Flashcard */
+.flash { text-align: center; padding: 34px 18px; }
+.flash .front { font-size: 26px; font-weight: 600; }
+.flash .back { margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--line); font-size: 17px; }
+.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 14px; }
+.grades.g3 { grid-template-columns: repeat(3, 1fr); }
+.grades .btn { padding: 8px 4px; font-size: 14px; }
+.grades .btn small { display: block; color: var(--muted); font-size: 12px; }
+.g-again { border-color: var(--bad) !important; }
+.g-easy { border-color: var(--ok) !important; }
+.progress { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+
+/* Lessons / tables */
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+/* Tab đang chọn: không dùng --brand (ở giao diện tối nó gần trùng màu nền trang) */
+.tabs .btn.on { background: var(--tab-on); color: var(--tab-on-ink); border-color: var(--tab-on); font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 13px; }
+.lesson h3 { margin: 0 0 6px; }
+.note { font-size: 13px; color: var(--muted); }
+.scroll-x { overflow-x: auto; }
+input[type=text], input[type=number], input[type=date] { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+label.radio { display: block; padding: 6px 0; cursor: pointer; }
+@media (max-width: 560px) {
+  .qtext { font-size: 16.5px; }
+  .grades { grid-template-columns: repeat(2, 1fr); }
+  .grades.g3 { grid-template-columns: repeat(3, 1fr); }
+}
+/* Narrow screens: the header is one row. The nav scrolls sideways instead of wrapping (it used to wrap to ~118px),
+   and every link is a 44px touch target. js/main.js navMark() scrolls the current link into view. */
+@media (max-width: 760px) {
+  .top { flex-wrap: nowrap; gap: 4px; padding-top: max(4px, env(safe-area-inset-top)); padding-bottom: 4px; padding-right: 0; }
+  .brand { flex: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .brand span { display: none; }
+  nav { flex: 1; min-width: 0; flex-wrap: nowrap; gap: 2px; overflow-x: auto; scrollbar-width: none; padding-right: 28px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+  nav::-webkit-scrollbar { display: none; }
+  nav a { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 10px; white-space: nowrap; }
+}
+
+/* Exam */
+.exambar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px; }
+.timer { font: 600 20px ui-monospace, SFMono-Regular, Menlo, monospace; }
+/* While an exam is running (.exambar is on the page): the question/timer/Submit bar stays in view instead of the site
+   header, and on narrow screens the main nav is hidden. Everything is back as soon as the exam screen is gone. */
+@supports selector(:has(a)) {
+  body:has(.exambar) .top { position: static; }
+  .exambar { position: sticky; top: max(6px, env(safe-area-inset-top)); z-index: 4; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  @media (max-width: 760px) {
+    body:has(.exambar) #nav { display: none; }
+    body:has(.exambar) main { padding-top: 10px; }
+  }
+}
+.exambar .row { gap: 6px; flex-wrap: nowrap; }
+@media (max-width: 560px) {
+  .exambar { display: grid; grid-template-columns: 1fr auto; gap: 0 8px; padding: 6px 10px; line-height: 1.35; }
+  .exambar > .row { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .exambar .timer { font-size: 17px; }
+  .exambar .btn { padding: 10px; font-size: 14px; min-height: 44px; }
+}
+.timer.low { color: var(--bad); }
+.qnav { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; margin-top: 8px; }
+.qnav button { font: inherit; font-size: 14px; padding: 6px 0; border-radius: 6px; border: 1.5px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; position: relative; }
+.qnav button.ans { background: var(--sel); border-color: var(--sel-line); }
+.qnav button.part { border-style: dashed; border-color: var(--sel-line); }
+.qnav button.cur { outline: 2px solid var(--accent); outline-offset: 1px; }
+.qnav button.flag::after { content: ""; position: absolute; top: 2px; right: 2px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.score { font-size: 56px; font-weight: 800; line-height: 1.1; margin-top: 6px; }
+.score small { font-size: 20px; color: var(--muted); font-weight: 500; }
+.score.pass { color: var(--ok); }
+.score.fail { color: var(--bad); }
+
+/* Course */
+.module { margin-top: 26px; scroll-margin-top: calc(var(--top-h, 56px) + 8px); }   /* #/learn/<d>: không bị thanh tiêu đề dính che; --top-h do js/main.js đo */
+.lessons { list-style: none; padding: 0; margin: 10px 0; display: flex; flex-direction: column; gap: 6px; }
+.lrow { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; }
+.lrow:hover { border-color: var(--accent); }
+.lnum { flex: 0 0 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--line); font-weight: 600; font-size: 13px; }
+.lrow.done .lnum { background: var(--ok); color: var(--on-fill); }
+.ltitle { flex: 1; font-weight: 500; }
+.crumb { color: var(--muted); margin-bottom: 6px; }
+.crumb a { color: var(--muted); }
+.lesson-page { max-width: 740px; }
+.lesson-page h1 { font-size: 26px; line-height: 1.3; margin-bottom: 4px; }
+.lesson-body { font-size: 17px; line-height: 1.75; }
+.lesson-body h3 { font-size: 20px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.lesson-body h4 { font-size: 17px; margin: 20px 0 6px; }
+.lesson-body p { margin: 10px 0; }
+.lesson-body li { margin: 4px 0; }
+.lesson-body table { font-size: 15px; display: block; overflow-x: auto; }
+.lesson-body pre { font-size: 14px; line-height: 1.5; overflow-x: auto; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); white-space: pre; }
+.lesson-body code { background: var(--line); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+.box { border-radius: 10px; padding: 12px 16px; margin: 16px 0; border-left: 4px solid; font-size: 16px; }
+.box > b:first-child { display: block; margin-bottom: 4px; }
+.box p { margin: 6px 0; }
+.box ul { margin: 6px 0; padding-left: 20px; }
+.box.idea { background: #eef4ff; border-color: #5b8def; }
+.box.example { background: #fff6e8; border-color: var(--accent); }
+.box.exam { background: #eaf7ef; border-color: var(--ok); }
+.box.trap { background: #fdeeee; border-color: var(--bad); }
+.box.goals { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); }
+.box.summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand); }
+@media (prefers-color-scheme: dark) {
+  .box.idea { background: #18233a; } .box.example { background: #2e2414; }
+  .box.exam { background: #132a1d; } .box.trap { background: #321a18; }
+  .box.summary { border-left-color: var(--muted); }
+}
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; margin: 16px 0; }
+.flow span { position: relative; background: var(--card); border: 1.5px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: 14px; font-weight: 500; }
+.flow span:not(:last-child)::after { content: "→"; position: absolute; right: -20px; top: 50%; transform: translateY(-50%); color: var(--accent); font-weight: 700; }
+.lesson-end { margin-top: 28px; }
+
+/* PWA */
+#updbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 30; background: var(--brand); color: #fff; padding: 10px 14px; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; gap: 10px; align-items: center; font-size: 14px; max-width: calc(100% - 32px); }
+/* Cảnh báo không lưu được tiến độ (js/core.js saveFailed): nằm phía trên thanh cập nhật */
+#savewarn { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(72px, calc(env(safe-area-inset-bottom) + 56px)); z-index: 31; background: var(--bad-bg); color: var(--text); border: 1px solid var(--bad); padding: 10px 14px; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; gap: 10px; align-items: center; font-size: 14px; width: max-content; max-width: calc(100% - 32px); }
+#savewarn button { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 6px; padding: 6px 10px; font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }
+#savewarn button.x { background: none; color: inherit; font-weight: 400; }
+#updbar button { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 6px; padding: 6px 10px; font: inherit; font-weight: 600; cursor: pointer; }
+main { padding-bottom: max(60px, env(safe-area-inset-bottom)); }
+
+/* Readiness */
+.v-ok { color: var(--ok); } .v-warn { color: var(--warn); } .v-no { color: var(--bad); }
+.score.v-ok, .score.v-warn, .score.v-no { font-size: 56px; }
+.ready .dots { display: flex; gap: 8px; margin-top: 8px; }
+.ready .dot { min-width: 56px; height: 30px; border-radius: 15px; border: 2px dashed var(--line); display: grid; place-items: center; font-size: 13px; font-weight: 600; }
+.ready .dot.ok { background: var(--ok-bg); border: 2px solid var(--ok); color: var(--ok); }
+.ready .dot.no { background: var(--bad-bg); border: 2px solid var(--bad); color: var(--bad); }
+.ready.yes { border-color: var(--ok); }
+
+/* Reading practice & task stats */
+.qtext.read { line-height: 2.1; }
+.tok { cursor: pointer; border-radius: 4px; padding: 1px 2px; }
+.tok:hover { background: var(--line); }
+.tok.mk { background: var(--kw); border-bottom: 2px solid var(--kw-line); }
+.read-review { border-left: 4px solid var(--accent); }
+table.tasks td { vertical-align: middle; }
+
+/* Trạng thái "chưa có gì để luyện" (Luyện tập / Luyện tập tự do) */
+.empty-state { text-align: center; }
+.empty-state .row { justify-content: center; }
+.quiz-note { margin: 10px 0 0; }
+
+/* Bản en/ja: ẩn chữ trên nav trong lúc nạp bộ ngôn ngữ (js/main.js bỏ class khi xong) */
+html.i18n-loading #nav { visibility: hidden; }

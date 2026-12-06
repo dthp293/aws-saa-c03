@@ -1,0 +1,15 @@
+{
+  "name": "SAA-C03 Study",
+  "short_name": "SAA-C03",
+  "description": "AWS Certified Solutions Architect – Associate (SAA-C03) exam prep: lessons, spaced repetition, mock exams. Works offline. Tiếng Việt / English / 日本語.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#232f3e",
+  "theme_color": "#232f3e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
