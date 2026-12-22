@@ -966,7 +966,7 @@
 <h3>Mã hóa at rest ở các dịch vụ khác</h3>
 <ul>
 <li><b>EBS</b>: volume mã hóa bảo vệ dữ liệu trên đĩa, dữ liệu truyền giữa instance và volume, mọi snapshot tạo từ volume và volume khôi phục từ snapshot đó. <b>Encryption by default</b> là thiết lập theo từng Region, áp cho volume và bản sao snapshot <b>mới</b>, không ảnh hưởng volume có sẵn. Volume chưa mã hóa: snapshot → copy snapshot có bật mã hóa → tạo volume mới.</li>
-<li><b>RDS</b>: chỉ bật mã hóa được <b>lúc tạo</b> DB instance. Instance chưa mã hóa: tạo snapshot → copy thành snapshot mã hóa → restore thành instance mới. Không thể có read replica mã hóa của instance chưa mã hóa. Read replica cùng Region dùng chung KMS key với nguồn.</li>
+<li><b>RDS</b>: <b>không bật được mã hóa tại chỗ</b> cho DB instance đang có. Instance chưa mã hóa: tạo snapshot → copy thành snapshot mã hóa → restore thành instance mới. RDS User Guide hiện còn nêu hai cách ít downtime hơn: blue/green deployment, hoặc tạo read replica mã hóa <b>trong cùng Region</b> rồi promote (tài liệu ôn cũ thường ghi là không làm được cách này). Instance đã mã hóa thì không thể có read replica không mã hóa; replica ở Region khác phải dùng KMS key của Region đích.</li>
 <li><b>DynamoDB</b>: mọi dữ liệu luôn được mã hóa at rest; chọn AWS owned key (mặc định), AWS managed key hoặc customer managed key.</li>
 <li><b>EFS</b>: thiết lập mã hóa at rest không đổi được sau khi tạo file system; mã hóa in transit bật khi mount bằng EFS mount helper (TLS).</li>
 <li><b>Chia sẻ snapshot mã hóa</b> (EBS, RDS) cho account khác: snapshot phải mã hóa bằng <b>customer managed key</b> và phải chia sẻ cả khóa đó; snapshot dùng AWS managed key mặc định không chia sẻ được. Snapshot mã hóa không thể để public.</li>

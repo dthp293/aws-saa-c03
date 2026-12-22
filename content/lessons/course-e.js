@@ -35,7 +35,7 @@
 <ul>
 <li><b>User-defined tags</b>: do bạn tự đặt và tự gắn, ví dụ <code>Project</code>, <code>Environment</code>, <code>Owner</code>.</li>
 <li><b>AWS-generated tags</b>: do AWS tạo và gắn, tiêu biểu là <code>aws:createdBy</code> (ai đã tạo resource).</li>
-<li>Cả hai loại đều phải được <b>kích hoạt riêng</b> thì mới hiện trong Cost Explorer hay báo cáo phân bổ chi phí. Tag có thể mất tới <b>24 giờ</b> mới xuất hiện trong console.</li>
+<li>Cả hai loại đều phải được <b>kích hoạt riêng</b> thì mới hiện trong Cost Explorer hay báo cáo phân bổ chi phí. Tag có thể mất tới <b>24 giờ</b> mới xuất hiện trong console; bấm activate thì trạng thái đổi ngay, nhưng báo cáo có thể mất thêm tới 24 giờ để cập nhật.</li>
 <li>Trong một organization, <b>chỉ management account</b> (và account đơn lẻ không thuộc organization) mới vào được trình quản lý cost allocation tags.</li>
 </ul>
 <div class="box trap"><b>⚠️ Bẫy hay gặp</b>
@@ -915,7 +915,7 @@
 <p>Hai dịch vụ migration khác trong phạm vi thi, đừng nhầm với DMS:</p>
 <ul>
 <li><b>AWS Application Migration Service</b> (nay AWS gọi là <b>AWS Transform MGN</b>): rehost, tức lift-and-shift, <b>cả máy chủ</b> vật lý, ảo hoặc cloud sang EC2 bằng replication liên tục ở mức block. Dùng nó cho database server thì kết quả vẫn là database tự quản trên EC2, không phải RDS.</li>
-<li><b>AWS Application Discovery Service</b>: thu thập cấu hình, mức sử dụng và quan hệ phụ thuộc của máy chủ on-premises để <b>lập kế hoạch</b> migrate, bằng Agentless Collector cho VMware hoặc Discovery Agent cài trên từng máy; dữ liệu xem trong AWS Migration Hub. Dịch vụ này hiện không còn mở cho khách hàng mới, AWS hướng sang AWS Transform, nhưng tên vẫn nằm trong exam guide.</li>
+<li><b>AWS Application Discovery Service</b>: thu thập cấu hình, mức sử dụng và quan hệ phụ thuộc của máy chủ on-premises để <b>lập kế hoạch</b> migrate, bằng Agentless Collector cho VMware hoặc Discovery Agent cài trên từng máy; dữ liệu xem trong AWS Migration Hub. Cả hai dịch vụ hiện không còn mở cho khách hàng mới và sẽ ngừng hẳn ngày 31/3/2027, AWS hướng sang AWS Transform, nhưng tên vẫn nằm trong exam guide.</li>
 </ul>
 
 <div class="box exam"><b>🎯 Đề thi hay hỏi</b>
