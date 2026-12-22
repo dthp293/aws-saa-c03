@@ -956,14 +956,18 @@
   },
   {
    "id": "F1-086",
-   "where": "lesson 1-9 §6, quick 1/6",
-   "claim": "RDS chỉ mã hóa được lúc tạo DB instance.",
+   "where": "lesson 1-9 §6, quick 1/6, q d1-94 exp",
+   "claim": "Không bật được mã hóa tại chỗ cho DB instance RDS đang có; phải tạo instance mới có mã hóa.",
    "result": "confirmed",
-   "quote": "You can only encrypt an Amazon RDS DB instance when you create it, not after the DB instance is created",
    "sources": [
     "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html"
    ],
-   "checks": 1
+   "checks": 2,
+   "note": "Re-checked 22 Dec 2026 after the weekly facts watch.",
+   "watch": [
+    "to turn on encryption or to change its KMS key"
+   ],
+   "quote": "You can't modify an existing Amazon RDS DB instance to turn on encryption or to change its KMS key"
   },
   {
    "id": "F1-087",
@@ -5194,12 +5198,12 @@
    "where": "service AWS Proton",
    "claim": "AWS ngừng hỗ trợ AWS Proton từ ngày 7/10/2026.",
    "result": "confirmed",
-   "quote": "On October 7, 2026, AWS will end support for AWS Proton.",
+   "quote": "On October 7, 2026, AWS will discontinue support for AWS Proton.",
    "sources": [
-    "https://docs.aws.amazon.com/proton/latest/userguide/Welcome.html",
-    "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html"
+    "https://aws.amazon.com/proton/"
    ],
-   "checks": 1
+   "checks": 2,
+   "note": "The Proton user guide was taken down (404) after support ended."
   },
   {
    "id": "F4-150",
@@ -5230,14 +5234,15 @@
   {
    "id": "F4-152",
    "where": "service AWS Device Farm",
-   "claim": "Device Farm test ứng dụng Android, iOS, web trên điện thoại và máy tính bảng thật do AWS host; có desktop browser testing chạy Selenium.",
+   "claim": "Device Farm test ứng dụng Android, iOS, web trên điện thoại và máy tính bảng thật, cùng Android emulator và iOS simulator, do AWS host; có desktop browser testing chạy Selenium.",
    "result": "confirmed",
-   "quote": "Device Farm is an app testing service that you can use to test and interact with your Android, iOS, and web apps on real, physical phones and tablets that are hosted by Amazon Web Services (AWS).",
+   "quote": "on real, physical phones and tablets, and on Android emulators and iOS simulators",
    "sources": [
     "https://docs.aws.amazon.com/devicefarm/latest/developerguide/welcome.html",
     "https://docs.aws.amazon.com/devicefarm/latest/testgrid/what-is-testgrid.html"
    ],
-   "checks": 1
+   "checks": 2,
+   "note": "Re-checked 22 Dec 2026 after the weekly facts watch."
   },
   {
    "id": "F4-153",
@@ -8039,14 +8044,20 @@
   },
   {
    "id": "F4-489",
-   "where": "lesson 5-1",
-   "claim": "Tag phải được activate mới hiện trong báo cáo; tag key có thể mất tới 24 giờ để xuất hiện và tới 24 giờ nữa để kích hoạt.",
+   "where": "lesson 5-1, lesson 4-1",
+   "claim": "Tag key có thể mất tới 24 giờ để xuất hiện trên trang cost allocation tags; activate đổi trạng thái ngay; Cost Explorer và các báo cáo mất tới 24 giờ để cập nhật.",
    "result": "confirmed",
-   "quote": "it can take up to 24 hours for the tag keys to appear on your cost allocation tags page for activation. It can then take up to 24 hours for tag keys to activate.",
+   "quote": "After you activate a tag key, its status changes immediately.",
    "sources": [
     "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/activating-tags.html"
    ],
-   "checks": 1
+   "checks": 2,
+   "note": "Re-checked 22 Dec 2026 after the weekly facts watch.",
+   "watch": [
+    "it can take up to 24 hours for the tag keys to appear on your cost allocation tags page for activation",
+    "After you activate a tag key, its status changes immediately",
+    "after their next data refresh, which can take up to 24 hours"
+   ]
   },
   {
    "id": "F4-490",
@@ -9267,6 +9278,45 @@
    "sources": [
     "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPNTunnels.html"
    ],
+   "checks": 1
+  },
+  {
+   "id": "F1-113",
+   "where": "lesson 1-9 §6, q d1-94 why1",
+   "claim": "Read replica mã hóa của DB instance chưa mã hóa làm được, nhưng phải cùng Region với nguồn.",
+   "quote": "To create an encrypted read replica of an unencrypted DB instance, the read replica must be in the same AWS Region as the source",
+   "sources": [
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html"
+   ],
+   "result": "fixed",
+   "note": "Added 22 Dec 2026 after the weekly facts watch. The API reference (CreateDBInstanceReadReplica) still says it is not possible at all; the question option uses another Region, which both pages rule out.",
+   "checks": 1
+  },
+  {
+   "id": "F1-114",
+   "where": "lesson 1-9 §6, q d1-94 exp",
+   "claim": "Copy snapshot RDS chưa mã hóa thì có thể mã hóa bản copy.",
+   "quote": "You can also encrypt a copy of an unencrypted snapshot",
+   "sources": [
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_CopySnapshot.html"
+   ],
+   "result": "fixed",
+   "note": "Added 22 Dec 2026 after the weekly facts watch.",
+   "checks": 1
+  },
+  {
+   "id": "F4-666",
+   "where": "lesson 4-6, service AWS Application Discovery Service",
+   "claim": "AWS Migration Hub và Application Discovery Service ngừng hẳn ngày 31/3/2027.",
+   "watch": [
+    "March 31, 2027",
+    "Migration Hub and AWS Application Discovery Service retire"
+   ],
+   "sources": [
+    "https://docs.aws.amazon.com/migrationhub/latest/ug/migrationhub-availability-change.html"
+   ],
+   "result": "fixed",
+   "note": "Added 22 Dec 2026 after the weekly facts watch.",
    "checks": 1
   }
  ]

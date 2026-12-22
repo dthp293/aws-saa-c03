@@ -1789,15 +1789,15 @@
     vi: "Một công ty có DB instance Amazon RDS for MySQL production chưa mã hóa. Chính sách mới yêu cầu mã hóa at rest. Solutions architect nên dùng cách nào để mã hóa database?",
     opts: [
       ["Modify the DB instance and select the encryption option", "Modify DB instance và chọn tùy chọn mã hóa"],
-      ["Create an encrypted read replica of the DB instance and promote it", "Tạo read replica mã hóa của DB instance rồi promote"],
+      ["Create an encrypted read replica of the DB instance in another AWS Region and promote it", "Tạo read replica mã hóa của DB instance ở Region khác rồi promote"],
       ["Create a snapshot, copy the snapshot with encryption enabled, and restore a new DB instance from the encrypted copy", "Tạo snapshot, copy snapshot có bật mã hóa, rồi restore DB instance mới từ bản copy mã hóa"],
       ["Enable encryption by default for Amazon EBS in the Region", "Bật encryption by default của EBS trong Region"],
     ],
     ans: [2],
-    exp: "RDS chỉ bật mã hóa được lúc tạo. Instance có sẵn: snapshot → copy có mã hóa → restore thành instance mới.",
+    exp: "Không bật mã hóa tại chỗ được cho DB instance đang có; phải tạo instance mới có mã hóa. Cách kinh điển trong đề: snapshot → copy có mã hóa → restore. RDS User Guide hiện còn nêu hai cách ít downtime hơn: blue/green deployment, hoặc read replica mã hóa trong cùng Region rồi promote.",
     why: [
       "Sai: không thể bật mã hóa cho DB instance sau khi đã tạo.",
-      "Sai: không thể có read replica mã hóa của một DB instance chưa mã hóa.",
+      "Sai: read replica mã hóa của một DB instance chưa mã hóa phải nằm cùng Region với nguồn, không tạo được ở Region khác.",
       "Đúng: đây là quy trình chuẩn để có bản mã hóa của một instance chưa mã hóa.",
       "Sai: thiết lập của EBS không áp cho storage của RDS instance đang chạy.",
     ],

@@ -58,7 +58,7 @@
 <li>Trong lúc tạo (hoặc ở tab <b>Properties</b> của bucket sau khi tạo), thêm hai tag: <code>project</code> = <code>banhngon-lab</code> và <code>env</code> = <code>lab</code>.</li>
 <li>Quay lại <b>Billing and Cost Management</b>, chọn <b>Cost allocation tags</b>. Ở tab user-defined, tìm hai tag key <code>project</code> và <code>env</code>.</li>
 <li>Nếu chưa thấy: bình thường. Sau khi bạn gắn tag cho tài nguyên, có thể mất tới <b>24 giờ</b> để tag key xuất hiện trên trang này. Quay lại vào hôm sau.</li>
-<li>Khi đã thấy, chọn hai tag key và bấm <b>Activate</b>. Việc kích hoạt cũng có thể mất tới 24 giờ.</li>
+<li>Khi đã thấy, chọn hai tag key và bấm <b>Activate</b>. Trạng thái đổi ngay, nhưng Cost Explorer và các báo cáo có thể mất tới 24 giờ để cập nhật.</li>
 <li>Xem thêm tab AWS-generated: ở đó có tag <code>aws:createdBy</code> do AWS tự gắn để ghi lại ai tạo tài nguyên. Loại tag này cũng phải được activate thì mới dùng được trong báo cáo chi phí.</li>
 </ol>
 <p><b>Quan sát:</b> tag key bạn kích hoạt áp dụng cho mọi tag value dùng chung key đó. Tag chỉ có ý nghĩa với chi phí <b>từ lúc được kích hoạt</b> trở đi, nên tổ chức nào cũng nên định chuẩn tag sớm.</p>
@@ -94,7 +94,7 @@
 <h3>Bẫy và liên hệ đề thi</h3>
 <div class="box trap"><b>⚠️ Bẫy hay gặp</b>
 <ul>
-<li><b>Gắn tag xong là thấy ngay trong Cost Explorer.</b> Sai: phải activate tag trong Billing, và có độ trễ tới 24 giờ ở mỗi bước.</li>
+<li><b>Gắn tag xong là thấy ngay trong Cost Explorer.</b> Sai: phải activate tag trong Billing, tag có thể mất tới 24 giờ mới hiện ra để activate, rồi báo cáo mất tới 24 giờ nữa để cập nhật.</li>
 <li><b>Budget chặn được chi tiêu.</b> Budget alert chỉ thông báo. Muốn tự động can thiệp phải cấu hình budget action.</li>
 <li><b>Budget báo tức thì.</b> Dữ liệu cập nhật vài lần mỗi ngày, nên luôn có độ trễ.</li>
 <li><b>Nhầm Cost Explorer với Cost and Usage Report.</b> Cost Explorer để xem nhanh bằng biểu đồ; Cost and Usage Report là dữ liệu thô chi tiết nhất để tự phân tích.</li>
@@ -126,7 +126,7 @@
     summary: [
       "AWS Budgets cảnh báo theo chi phí thực tế hoặc dự báo, qua email hoặc SNS; dữ liệu cập nhật vài lần mỗi ngày nên luôn có độ trễ.",
       "Theo dõi budget và nhận thông báo không tính phí; budget action (từ budget thứ ba) và budget report mới có phí.",
-      "Cost allocation tags phải được activate trong Billing; mỗi bước (xuất hiện, kích hoạt) có thể mất tới 24 giờ.",
+      "Cost allocation tags phải được activate trong Billing; tag mất tới 24 giờ để xuất hiện, activate có hiệu lực ngay, báo cáo mất tới 24 giờ để cập nhật.",
       "Cost Explorer: xem, lọc, group by Service hoặc Tag; dữ liệu tới 13 tháng; giao diện miễn phí, API tính phí theo request.",
       "Chọn công cụ theo câu hỏi: báo trước → Budgets; phân tích bằng biểu đồ → Cost Explorer; dữ liệu chi tiết nhất → Cost and Usage Report.",
       "Free Tier hiện nay dựa trên credit với Free plan (không phát sinh phí, tối đa 6 tháng) và Paid plan (trả phần vượt credit)."
