@@ -1523,7 +1523,7 @@
       ["API keys with a usage plan", "API key kèm usage plan"],
       ["A Lambda authorizer", "Lambda authorizer"],
       ["A Cognito user pool authorizer", "Cognito user pool authorizer"],
-      ["IAM authorization", "IAM authorization"],
+      ["IAM authorization", "Phân quyền bằng IAM"],
     ],
     ans: [1],
     exp: "Logic xác thực tùy chỉnh, token bên thứ ba → Lambda authorizer.",

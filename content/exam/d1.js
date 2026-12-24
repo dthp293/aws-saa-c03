@@ -702,7 +702,7 @@
     en: "A company processes credit card numbers that customers submit in a web form through Amazon CloudFront. Only the payment microservice should be able to read the card numbers; other components that handle the request must see only ciphertext for that field. Which CloudFront feature meets this requirement?",
     vi: "Một công ty xử lý số thẻ tín dụng khách nhập trong form web đi qua CloudFront. Chỉ microservice thanh toán được đọc số thẻ; các thành phần khác xử lý request chỉ được thấy bản mã của trường đó. Tính năng nào của CloudFront đáp ứng?",
     opts: [
-      ["Field-level encryption", "Field-level encryption"],
+      ["Field-level encryption", "Mã hóa ở mức trường (field-level encryption)"],
       ["Geographic restrictions on the distribution", "Geographic restriction trên distribution"],
       ["Origin Shield", "Origin Shield"],
       ["Signed cookies", "Signed cookie"],
