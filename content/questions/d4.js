@@ -897,7 +897,7 @@
     vi: "Một startup sắp ra mắt game mobile và lưu hồ sơ người chơi dạng key-value trong Amazon DynamoDB. Đội không đoán được lưu lượng: có thể gần như bằng 0 nhiều ngày rồi tăng vọt sau một chiến dịch marketing. Đội không muốn quản lý capacity. Cấu hình bảng nào tiết kiệm nhất?",
     opts: [
       ["Provisioned capacity mode with RCUs and WCUs fixed at the expected peak", "Provisioned capacity mode với RCU và WCU đặt cố định ở mức đỉnh dự kiến"],
-      ["On-demand capacity mode", "On-demand capacity mode"],
+      ["On-demand capacity mode", "Chế độ công suất on-demand"],
       ["Provisioned capacity mode with 1-year reserved capacity sized for the peak", "Provisioned capacity mode kèm reserved capacity 1 năm theo mức đỉnh"],
       ["Move the data to a Multi-AZ Amazon RDS for MySQL DB instance sized for the peak", "Chuyển dữ liệu sang DB instance Amazon RDS for MySQL Multi-AZ có kích cỡ theo mức đỉnh"],
     ],

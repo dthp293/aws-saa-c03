@@ -680,10 +680,10 @@
     en: "A company deploys the same REST API in the us-east-1, eu-west-1, and ap-southeast-1 Regions. All three deployments are active. The company wants each user's requests to be sent to the Region that gives that user the fastest response, using DNS. Which Amazon Route 53 routing policy should be used?",
     vi: "Một công ty triển khai cùng một REST API ở các Region us-east-1, eu-west-1 và ap-southeast-1. Cả ba đều hoạt động. Công ty muốn request của mỗi người dùng được gửi tới Region cho người đó phản hồi nhanh nhất, bằng DNS. Nên dùng routing policy nào của Amazon Route 53?",
     opts: [
-      ["Failover routing", "Failover routing"],
+      ["Failover routing", "Định tuyến chuyển đổi dự phòng (failover)"],
       ["Weighted routing with equal weights", "Weighted routing với trọng số bằng nhau"],
-      ["Simple routing", "Simple routing"],
-      ["Latency-based routing", "Latency-based routing"],
+      ["Simple routing", "Định tuyến đơn giản (simple)"],
+      ["Latency-based routing", "Định tuyến theo độ trễ (latency-based)"],
     ],
     ans: [3],
     exp: "Đa Region active-active, gửi người dùng tới Region nhanh nhất bằng DNS → latency-based routing.",
