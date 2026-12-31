@@ -50,7 +50,7 @@ for(const ui of ['en','ja']){const r=boot(ui);await new Promise(res=>setTimeout(
  const hs=[...D.course.map(c=>'#/lesson/'+c.id),'#/learn','#/learn/sum/1','#/learn/sum/2','#/learn/sum/3','#/learn/sum/4','#/glossary','#/exam','#/practice','#/review/free','#/',...ROUTES];
  for(const h of hs){r.ctx.location.hash=h;T.route();const o=r.els.app.innerHTML;n++;
   if(o.includes(r.ctx.CLF_I18N[ui].ui['rec.title']))bad.push(ui+' '+h+' RECOVERY');const l=leak(o);if(l)bad.push(ui+' '+h+' VI: '+l);
-  if(/undefined|NaN|\{[a-z]+\}|\[object/.test(o.replace(/<script[\s\S]*?<\/script>/g,'')))bad.push(ui+' '+h+' odd: '+(o.match(/.{0,40}(undefined|NaN|\{[a-z]+\}|\[object).{0,40}/)||[''])[0]);}
+  if(/undefined|NaN|\{[a-z]+\}|\[object/.test(o))bad.push(ui+' '+h+' odd: '+(o.match(/.{0,40}(undefined|NaN|\{[a-z]+\}|\[object).{0,40}/)||[''])[0]);}
  // answer 120 random practice questions wrong and right
  for(let k=0;k<120;k++){r.ctx.location.hash='#/practice/all';T.S.cards={};T.route();const h=r.els.app.innerHTML;
   const need=/Choose THREE|3 つ選択/.test(h)?3:/Choose TWO|2 つ選択/.test(h)?2:1;[...h.matchAll(/data-i="(\d+)"/g)].slice(0,need).forEach(m=>r.els.app.onclick({target:{closest:s=>s==='.opt'?{dataset:{i:m[1]}}:null}}));

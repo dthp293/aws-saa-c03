@@ -34,9 +34,10 @@ ok(!dup.length, `${decl.size} top-level names, each declared once ` + dup.join('
 // Other scripts on the page (inline <script> blocks, content/, i18n/ incl. en/ja loaded later) share the same global
 // scope: their top-level var/let/const/function names must not collide with the app's.
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const tags = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\b[^>]*>/gi)].map(m => ({ src: (m[1].match(/src="([^"]+)"/) || [])[1], code: m[2] }));
 const others = [
-  ...[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m, i) => ['index.html inline #' + (i + 1), m[1]]),
-  ...[...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).filter(f => !f.startsWith('js/')).map(f => [f, fs.readFileSync(path.join(ROOT, f), 'utf8')]),
+  ...tags.filter(s => !s.src).map((s, i) => ['index.html inline #' + (i + 1), s.code]),
+  ...tags.map(s => s.src).filter(f => f && !f.startsWith('js/')).map(f => [f, fs.readFileSync(path.join(ROOT, f), 'utf8')]),
   ...['en', 'ja'].flatMap(l => fs.readdirSync(path.join(ROOT, 'i18n', l)).map(f => [`i18n/${l}/${f}`, fs.readFileSync(path.join(ROOT, 'i18n', l, f), 'utf8')])),
 ];
 // Names a script adds to the global scope: top-level function/let/const/var, plus `var` inside top-level blocks
@@ -69,7 +70,7 @@ const clash = [...decl.keys()].filter(n => browser.has(n));
 ok(!clash.length, 'no top-level name shadows a browser global ' + clash.join(', '));
 // strip comments and strings roughly, then count word occurrences
 const all = Object.values(code).join('\n').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '');
-const unused = [...decl.keys()].filter(n => (all.match(new RegExp('(?<![\\w$.])' + n.replace(/\$/g, '\\$') + '(?![\\w$])', 'g')) || []).length < 2);
+const unused = [...decl.keys()].filter(n => (all.match(new RegExp('(?<![\\w$.])' + n.replace(/[\\$]/g, '\\$&') + '(?![\\w$])', 'g')) || []).length < 2);
 ok(!unused.length, 'every top-level name is used ' + unused.join(', '));
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED');
 process.exit(fails ? 1 : 0);
