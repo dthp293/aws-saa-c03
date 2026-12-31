@@ -24,6 +24,7 @@ eq(pageText('These PoPs host <a href="x">Amazon CloudFront</a>, a CDN (<a>Amazon
 // pageText
 eq(pageText('<html><head><style>p { color: red }</style><script>var x = "<b>no</b>";</script></head><body><h1>S3</h1><p>Up to <b>50&nbsp;TB</b></p></body></html>'),
   's3 up to 50 tb', 'pageText: tags, scripts and styles removed; text normalized');
+eq(pageText('<p>S3</p><SCRIPT>var x = 1;</SCRIPT ><p>EBS</p>'), 's3 ebs', 'pageText: upper-case script tags and "</script >" are removed too');
 eq(pageText('<td>&lt; 15 mins</td><td>&#x3c; 1 hour</td>'), '< 15 mins < 1 hour', 'pageText: an escaped "<" in the text survives tag removal');
 
 // fragments

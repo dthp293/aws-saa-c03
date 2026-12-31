@@ -16,7 +16,7 @@ const decode = s => s.replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt
 // becomes "Amazon CloudFront , a CDN" and would never match the quote.
 const norm = s => decode(s).toLowerCase().replace(/[“”„"]/g, '"').replace(/[‘’`]/g, "'").replace(/[–—−]/g, '-')
   .replace(/[|•·]/g, ' ').replace(/\s+/g, ' ').replace(/ ([,.;:)])/g, '$1').replace(/\( /g, '(').trim();
-const pageText = html => norm(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' '));
+const pageText = html => norm(html.replace(/<script\b[\s\S]*?<\/script\b[^>]*>|<style\b[\s\S]*?<\/style\b[^>]*>/gi, ' ').replace(/<[^>]+>/g, ' '));
 // A quote may be abridged with "…": every fragment of 3+ words must be on the page. (A table row quoted with "|" is one
 // fragment: norm drops the separators on both sides.)
 const fragments = q => norm(q).split(/\.\.\.|…/).map(x => x.trim()).filter(x => x.split(' ').length >= 3);

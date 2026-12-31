@@ -46,7 +46,7 @@ function focusPage() {
 // Thông báo cho trình đọc màn hình (vùng aria-live cố định trong index.html; #app bị vẽ lại nên không dùng được)
 function announce(html) {
   const l = document.getElementById('live');
-  if (l) l.textContent = String(html).replace(/<[^>]+>/g, '').trim();
+  if (l) l.textContent = String(html).split('<').map((s, i) => i ? s.slice(s.indexOf('>') + 1) : s).join('').trim();   // bỏ thẻ HTML
 }
 // Space trên lựa chọn / từ đang focus = bấm vào nó. Enter cũng vậy, trừ khi lựa chọn đã được chọn: lúc đó Enter giữ
 // việc sẵn có của trang (Kiểm tra). Bắt ở pha capture để phím tắt chung (onKey) không chạy thêm lần nữa.
